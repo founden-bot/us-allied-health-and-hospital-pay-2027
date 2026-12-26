@@ -1,0 +1,4222 @@
+{
+  "source": {
+    "name": "US General Services Administration, per diem rates for fiscal year 2027 (ZIP code file)",
+    "url": "https://www.gsa.gov/travel/plan-book/per-diem-rates"
+  },
+  "fiscal_year": "2027",
+  "processed": "2026-11-09",
+  "standard_us_daily": {
+    "lodging": 113,
+    "meals": 68
+  },
+  "standard_us_weekly_stipend_cap_usd": 1267,
+  "calculator_url": "https://carejobs.now/calculators/travel-nurse-stipend-calculator",
+  "blended_rate_tool_url": "https://carejobs.now/tools/gsa-stipend-blended-rate-calculator",
+  "destinations": [
+    {
+      "destination": "Park City",
+      "state": "UT",
+      "counties": [
+        "Summit County"
+      ],
+      "meals_daily_usd": 92,
+      "jan_2027_lodging_daily_usd": 499,
+      "feb_2027_lodging_daily_usd": 499,
+      "mar_2027_lodging_daily_usd": 499,
+      "jan_2027_weekly_stipend_cap_usd": 4137,
+      "feb_2027_weekly_stipend_cap_usd": 4137,
+      "mar_2027_weekly_stipend_cap_usd": 4137
+    },
+    {
+      "destination": "Aspen",
+      "state": "CO",
+      "counties": [
+        "Pitkin County"
+      ],
+      "meals_daily_usd": 92,
+      "jan_2027_lodging_daily_usd": 419,
+      "feb_2027_lodging_daily_usd": 419,
+      "mar_2027_lodging_daily_usd": 419,
+      "jan_2027_weekly_stipend_cap_usd": 3577,
+      "feb_2027_weekly_stipend_cap_usd": 3577,
+      "mar_2027_weekly_stipend_cap_usd": 3577
+    },
+    {
+      "destination": "Vail",
+      "state": "CO",
+      "counties": [
+        "Eagle County"
+      ],
+      "meals_daily_usd": 92,
+      "jan_2027_lodging_daily_usd": 417,
+      "feb_2027_lodging_daily_usd": 417,
+      "mar_2027_lodging_daily_usd": 417,
+      "jan_2027_weekly_stipend_cap_usd": 3563,
+      "feb_2027_weekly_stipend_cap_usd": 3563,
+      "mar_2027_weekly_stipend_cap_usd": 3563
+    },
+    {
+      "destination": "Key West",
+      "state": "FL",
+      "counties": [
+        "Monroe County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 383,
+      "feb_2027_lodging_daily_usd": 452,
+      "mar_2027_lodging_daily_usd": 452,
+      "jan_2027_weekly_stipend_cap_usd": 3283,
+      "feb_2027_weekly_stipend_cap_usd": 3766,
+      "mar_2027_weekly_stipend_cap_usd": 3766
+    },
+    {
+      "destination": "Telluride",
+      "state": "CO",
+      "counties": [
+        "San Miguel County"
+      ],
+      "meals_daily_usd": 92,
+      "jan_2027_lodging_daily_usd": 367,
+      "feb_2027_lodging_daily_usd": 367,
+      "mar_2027_lodging_daily_usd": 367,
+      "jan_2027_weekly_stipend_cap_usd": 3213,
+      "feb_2027_weekly_stipend_cap_usd": 3213,
+      "mar_2027_weekly_stipend_cap_usd": 3213
+    },
+    {
+      "destination": "San Francisco",
+      "state": "CA",
+      "counties": [
+        "San Francisco County"
+      ],
+      "meals_daily_usd": 92,
+      "jan_2027_lodging_daily_usd": 325,
+      "feb_2027_lodging_daily_usd": 325,
+      "mar_2027_lodging_daily_usd": 325,
+      "jan_2027_weekly_stipend_cap_usd": 2919,
+      "feb_2027_weekly_stipend_cap_usd": 2919,
+      "mar_2027_weekly_stipend_cap_usd": 2919
+    },
+    {
+      "destination": "Sun Valley / Ketchum",
+      "state": "ID",
+      "counties": [
+        "Blaine County",
+        "Elmore County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 316,
+      "feb_2027_lodging_daily_usd": 316,
+      "mar_2027_lodging_daily_usd": 316,
+      "jan_2027_weekly_stipend_cap_usd": 2772,
+      "feb_2027_weekly_stipend_cap_usd": 2772,
+      "mar_2027_weekly_stipend_cap_usd": 2772
+    },
+    {
+      "destination": "Steamboat Springs",
+      "state": "CO",
+      "counties": [
+        "Routt County"
+      ],
+      "meals_daily_usd": 92,
+      "jan_2027_lodging_daily_usd": 299,
+      "feb_2027_lodging_daily_usd": 299,
+      "mar_2027_lodging_daily_usd": 299,
+      "jan_2027_weekly_stipend_cap_usd": 2737,
+      "feb_2027_weekly_stipend_cap_usd": 2737,
+      "mar_2027_weekly_stipend_cap_usd": 2737
+    },
+    {
+      "destination": "Silverthorne / Breckenridge",
+      "state": "CO",
+      "counties": [
+        "Summit County"
+      ],
+      "meals_daily_usd": 92,
+      "jan_2027_lodging_daily_usd": 296,
+      "feb_2027_lodging_daily_usd": 296,
+      "mar_2027_lodging_daily_usd": 296,
+      "jan_2027_weekly_stipend_cap_usd": 2716,
+      "feb_2027_weekly_stipend_cap_usd": 2716,
+      "mar_2027_weekly_stipend_cap_usd": 2716
+    },
+    {
+      "destination": "Santa Monica",
+      "state": "CA",
+      "counties": [
+        "Los Angeles County"
+      ],
+      "meals_daily_usd": 92,
+      "jan_2027_lodging_daily_usd": 283,
+      "feb_2027_lodging_daily_usd": 283,
+      "mar_2027_lodging_daily_usd": 283,
+      "jan_2027_weekly_stipend_cap_usd": 2625,
+      "feb_2027_weekly_stipend_cap_usd": 2625,
+      "mar_2027_weekly_stipend_cap_usd": 2625
+    },
+    {
+      "destination": "Boca Raton / Delray Beach / Jupiter",
+      "state": "FL",
+      "counties": [
+        "Palm Beach County",
+        "Hendry County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 265,
+      "feb_2027_lodging_daily_usd": 265,
+      "mar_2027_lodging_daily_usd": 265,
+      "jan_2027_weekly_stipend_cap_usd": 2457,
+      "feb_2027_weekly_stipend_cap_usd": 2457,
+      "mar_2027_weekly_stipend_cap_usd": 2457
+    },
+    {
+      "destination": "South Lake Tahoe",
+      "state": "CA",
+      "counties": [
+        "El Dorado County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 262,
+      "feb_2027_lodging_daily_usd": 262,
+      "mar_2027_lodging_daily_usd": 262,
+      "jan_2027_weekly_stipend_cap_usd": 2436,
+      "feb_2027_weekly_stipend_cap_usd": 2436,
+      "mar_2027_weekly_stipend_cap_usd": 2436
+    },
+    {
+      "destination": "Naples",
+      "state": "FL",
+      "counties": [
+        "Collier County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 267,
+      "feb_2027_lodging_daily_usd": 326,
+      "mar_2027_lodging_daily_usd": 326,
+      "jan_2027_weekly_stipend_cap_usd": 2429,
+      "feb_2027_weekly_stipend_cap_usd": 2842,
+      "mar_2027_weekly_stipend_cap_usd": 2842
+    },
+    {
+      "destination": "Vero Beach",
+      "state": "FL",
+      "counties": [
+        "Indian River County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 259,
+      "feb_2027_lodging_daily_usd": 259,
+      "mar_2027_lodging_daily_usd": 259,
+      "jan_2027_weekly_stipend_cap_usd": 2331,
+      "feb_2027_weekly_stipend_cap_usd": 2331,
+      "mar_2027_weekly_stipend_cap_usd": 2331
+    },
+    {
+      "destination": "Fort Lauderdale",
+      "state": "FL",
+      "counties": [
+        "Broward County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 232,
+      "feb_2027_lodging_daily_usd": 232,
+      "mar_2027_lodging_daily_usd": 232,
+      "jan_2027_weekly_stipend_cap_usd": 2226,
+      "feb_2027_weekly_stipend_cap_usd": 2226,
+      "mar_2027_weekly_stipend_cap_usd": 2226
+    },
+    {
+      "destination": "Nashville",
+      "state": "TN",
+      "counties": [
+        "Davidson County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 230,
+      "feb_2027_lodging_daily_usd": 230,
+      "mar_2027_lodging_daily_usd": 230,
+      "jan_2027_weekly_stipend_cap_usd": 2212,
+      "feb_2027_weekly_stipend_cap_usd": 2212,
+      "mar_2027_weekly_stipend_cap_usd": 2212
+    },
+    {
+      "destination": "Miami",
+      "state": "FL",
+      "counties": [
+        "Miami/Dade County"
+      ],
+      "meals_daily_usd": 92,
+      "jan_2027_lodging_daily_usd": 219,
+      "feb_2027_lodging_daily_usd": 244,
+      "mar_2027_lodging_daily_usd": 244,
+      "jan_2027_weekly_stipend_cap_usd": 2177,
+      "feb_2027_weekly_stipend_cap_usd": 2352,
+      "mar_2027_weekly_stipend_cap_usd": 2352
+    },
+    {
+      "destination": "Sunnyvale / Palo Alto / San Jose",
+      "state": "CA",
+      "counties": [
+        "Santa Clara County"
+      ],
+      "meals_daily_usd": 92,
+      "jan_2027_lodging_daily_usd": 218,
+      "feb_2027_lodging_daily_usd": 218,
+      "mar_2027_lodging_daily_usd": 218,
+      "jan_2027_weekly_stipend_cap_usd": 2170,
+      "feb_2027_weekly_stipend_cap_usd": 2170,
+      "mar_2027_weekly_stipend_cap_usd": 2170
+    },
+    {
+      "destination": "Charleston",
+      "state": "SC",
+      "counties": [
+        "Dorchester County",
+        "Berkeley County",
+        "Charleston County"
+      ],
+      "meals_daily_usd": 92,
+      "jan_2027_lodging_daily_usd": 218,
+      "feb_2027_lodging_daily_usd": 218,
+      "mar_2027_lodging_daily_usd": 288,
+      "jan_2027_weekly_stipend_cap_usd": 2170,
+      "feb_2027_weekly_stipend_cap_usd": 2170,
+      "mar_2027_weekly_stipend_cap_usd": 2660
+    },
+    {
+      "destination": "Jackson / Pinedale",
+      "state": "WY",
+      "counties": [
+        "Sublette County",
+        "Teton County"
+      ],
+      "meals_daily_usd": 92,
+      "jan_2027_lodging_daily_usd": 215,
+      "feb_2027_lodging_daily_usd": 215,
+      "mar_2027_lodging_daily_usd": 215,
+      "jan_2027_weekly_stipend_cap_usd": 2149,
+      "feb_2027_weekly_stipend_cap_usd": 2149,
+      "mar_2027_weekly_stipend_cap_usd": 2149
+    },
+    {
+      "destination": "Santa Barbara",
+      "state": "CA",
+      "counties": [
+        "Santa Barbara County"
+      ],
+      "meals_daily_usd": 92,
+      "jan_2027_lodging_daily_usd": 214,
+      "feb_2027_lodging_daily_usd": 214,
+      "mar_2027_lodging_daily_usd": 214,
+      "jan_2027_weekly_stipend_cap_usd": 2142,
+      "feb_2027_weekly_stipend_cap_usd": 2142,
+      "mar_2027_weekly_stipend_cap_usd": 2142
+    },
+    {
+      "destination": "Boston / Cambridge",
+      "state": "MA",
+      "counties": [
+        "Suffolk County",
+        "Middlesex County"
+      ],
+      "meals_daily_usd": 92,
+      "jan_2027_lodging_daily_usd": 213,
+      "feb_2027_lodging_daily_usd": 213,
+      "mar_2027_lodging_daily_usd": 305,
+      "jan_2027_weekly_stipend_cap_usd": 2135,
+      "feb_2027_weekly_stipend_cap_usd": 2135,
+      "mar_2027_weekly_stipend_cap_usd": 2779
+    },
+    {
+      "destination": "Yosemite National Park",
+      "state": "CA",
+      "counties": [
+        "Mariposa County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 212,
+      "feb_2027_lodging_daily_usd": 212,
+      "mar_2027_lodging_daily_usd": 212,
+      "jan_2027_weekly_stipend_cap_usd": 2086,
+      "feb_2027_weekly_stipend_cap_usd": 2086,
+      "mar_2027_weekly_stipend_cap_usd": 2086
+    },
+    {
+      "destination": "District of Columbia",
+      "state": "DC",
+      "counties": [
+        "District of Columbia County",
+        "Fairfax County",
+        "Prince George's County",
+        "Montgomery County",
+        "Fairfax City",
+        "Falls Church County",
+        "Arlington County",
+        "Alexandria County"
+      ],
+      "meals_daily_usd": 92,
+      "jan_2027_lodging_daily_usd": 203,
+      "feb_2027_lodging_daily_usd": 203,
+      "mar_2027_lodging_daily_usd": 295,
+      "jan_2027_weekly_stipend_cap_usd": 2065,
+      "feb_2027_weekly_stipend_cap_usd": 2065,
+      "mar_2027_weekly_stipend_cap_usd": 2709
+    },
+    {
+      "destination": "Mammoth Lakes",
+      "state": "CA",
+      "counties": [
+        "Mono County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 208,
+      "feb_2027_lodging_daily_usd": 208,
+      "mar_2027_lodging_daily_usd": 208,
+      "jan_2027_weekly_stipend_cap_usd": 2058,
+      "feb_2027_weekly_stipend_cap_usd": 2058,
+      "mar_2027_weekly_stipend_cap_usd": 2058
+    },
+    {
+      "destination": "San Diego",
+      "state": "CA",
+      "counties": [
+        "San Diego County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 208,
+      "feb_2027_lodging_daily_usd": 208,
+      "mar_2027_lodging_daily_usd": 208,
+      "jan_2027_weekly_stipend_cap_usd": 2058,
+      "feb_2027_weekly_stipend_cap_usd": 2058,
+      "mar_2027_weekly_stipend_cap_usd": 2058
+    },
+    {
+      "destination": "Fort Myers",
+      "state": "FL",
+      "counties": [
+        "Lee County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 213,
+      "feb_2027_lodging_daily_usd": 213,
+      "mar_2027_lodging_daily_usd": 213,
+      "jan_2027_weekly_stipend_cap_usd": 2051,
+      "feb_2027_weekly_stipend_cap_usd": 2051,
+      "mar_2027_weekly_stipend_cap_usd": 2051
+    },
+    {
+      "destination": "Atlanta",
+      "state": "GA",
+      "counties": [
+        "DeKalb County",
+        "Fulton County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 207,
+      "feb_2027_lodging_daily_usd": 207,
+      "mar_2027_lodging_daily_usd": 207,
+      "jan_2027_weekly_stipend_cap_usd": 2051,
+      "feb_2027_weekly_stipend_cap_usd": 2051,
+      "mar_2027_weekly_stipend_cap_usd": 2051
+    },
+    {
+      "destination": "Martha's Vineyard",
+      "state": "MA",
+      "counties": [
+        "Dukes County"
+      ],
+      "meals_daily_usd": 92,
+      "jan_2027_lodging_daily_usd": 199,
+      "feb_2027_lodging_daily_usd": 199,
+      "mar_2027_lodging_daily_usd": 199,
+      "jan_2027_weekly_stipend_cap_usd": 2037,
+      "feb_2027_weekly_stipend_cap_usd": 2037,
+      "mar_2027_weekly_stipend_cap_usd": 2037
+    },
+    {
+      "destination": "Tucson",
+      "state": "AZ",
+      "counties": [
+        "Pima County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 208,
+      "feb_2027_lodging_daily_usd": 208,
+      "mar_2027_lodging_daily_usd": 208,
+      "jan_2027_weekly_stipend_cap_usd": 2016,
+      "feb_2027_weekly_stipend_cap_usd": 2016,
+      "mar_2027_weekly_stipend_cap_usd": 2016
+    },
+    {
+      "destination": "Monterey",
+      "state": "CA",
+      "counties": [
+        "Monterey County"
+      ],
+      "meals_daily_usd": 92,
+      "jan_2027_lodging_daily_usd": 196,
+      "feb_2027_lodging_daily_usd": 209,
+      "mar_2027_lodging_daily_usd": 209,
+      "jan_2027_weekly_stipend_cap_usd": 2016,
+      "feb_2027_weekly_stipend_cap_usd": 2107,
+      "mar_2027_weekly_stipend_cap_usd": 2107
+    },
+    {
+      "destination": "Albuquerque",
+      "state": "NM",
+      "counties": [
+        "Bernalillo County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 208,
+      "feb_2027_lodging_daily_usd": 208,
+      "mar_2027_lodging_daily_usd": 208,
+      "jan_2027_weekly_stipend_cap_usd": 2016,
+      "feb_2027_weekly_stipend_cap_usd": 2016,
+      "mar_2027_weekly_stipend_cap_usd": 2016
+    },
+    {
+      "destination": "Napa",
+      "state": "CA",
+      "counties": [
+        "Napa County"
+      ],
+      "meals_daily_usd": 92,
+      "jan_2027_lodging_daily_usd": 194,
+      "feb_2027_lodging_daily_usd": 194,
+      "mar_2027_lodging_daily_usd": 194,
+      "jan_2027_weekly_stipend_cap_usd": 2002,
+      "feb_2027_weekly_stipend_cap_usd": 2002,
+      "mar_2027_weekly_stipend_cap_usd": 2002
+    },
+    {
+      "destination": "Los Angeles",
+      "state": "CA",
+      "counties": [
+        "Los Angeles County",
+        "Orange County",
+        "Ventura County",
+        "San Bernardino County",
+        "Kern County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 199,
+      "feb_2027_lodging_daily_usd": 199,
+      "mar_2027_lodging_daily_usd": 199,
+      "jan_2027_weekly_stipend_cap_usd": 1995,
+      "feb_2027_weekly_stipend_cap_usd": 1995,
+      "mar_2027_weekly_stipend_cap_usd": 1995
+    },
+    {
+      "destination": "New York City",
+      "state": "NY",
+      "counties": [
+        "Manhattan County",
+        "Staten Island County",
+        "Bronx County",
+        "Queens County",
+        "Kings County"
+      ],
+      "meals_daily_usd": 92,
+      "jan_2027_lodging_daily_usd": 189,
+      "feb_2027_lodging_daily_usd": 189,
+      "mar_2027_lodging_daily_usd": 296,
+      "jan_2027_weekly_stipend_cap_usd": 1967,
+      "feb_2027_weekly_stipend_cap_usd": 1967,
+      "mar_2027_weekly_stipend_cap_usd": 2716
+    },
+    {
+      "destination": "San Mateo / Foster City / Belmont",
+      "state": "CA",
+      "counties": [
+        "San Mateo County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 194,
+      "feb_2027_lodging_daily_usd": 194,
+      "mar_2027_lodging_daily_usd": 194,
+      "jan_2027_weekly_stipend_cap_usd": 1960,
+      "feb_2027_weekly_stipend_cap_usd": 1960,
+      "mar_2027_weekly_stipend_cap_usd": 1960
+    },
+    {
+      "destination": "Seattle",
+      "state": "WA",
+      "counties": [
+        "King County"
+      ],
+      "meals_daily_usd": 92,
+      "jan_2027_lodging_daily_usd": 188,
+      "feb_2027_lodging_daily_usd": 188,
+      "mar_2027_lodging_daily_usd": 188,
+      "jan_2027_weekly_stipend_cap_usd": 1960,
+      "feb_2027_weekly_stipend_cap_usd": 1960,
+      "mar_2027_weekly_stipend_cap_usd": 1960
+    },
+    {
+      "destination": "Philadelphia",
+      "state": "PA",
+      "counties": [
+        "Philadelphia County"
+      ],
+      "meals_daily_usd": 92,
+      "jan_2027_lodging_daily_usd": 185,
+      "feb_2027_lodging_daily_usd": 185,
+      "mar_2027_lodging_daily_usd": 185,
+      "jan_2027_weekly_stipend_cap_usd": 1939,
+      "feb_2027_weekly_stipend_cap_usd": 1939,
+      "mar_2027_weekly_stipend_cap_usd": 1939
+    },
+    {
+      "destination": "Palm Springs",
+      "state": "CA",
+      "counties": [
+        "Riverside County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 186,
+      "feb_2027_lodging_daily_usd": 192,
+      "mar_2027_lodging_daily_usd": 192,
+      "jan_2027_weekly_stipend_cap_usd": 1904,
+      "feb_2027_weekly_stipend_cap_usd": 1946,
+      "mar_2027_weekly_stipend_cap_usd": 1946
+    },
+    {
+      "destination": "Arlington / Fort Worth / Grapevine",
+      "state": "TX",
+      "counties": [
+        "Tarrant County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 192,
+      "feb_2027_lodging_daily_usd": 192,
+      "mar_2027_lodging_daily_usd": 192,
+      "jan_2027_weekly_stipend_cap_usd": 1904,
+      "feb_2027_weekly_stipend_cap_usd": 1904,
+      "mar_2027_weekly_stipend_cap_usd": 1904
+    },
+    {
+      "destination": "Stowe",
+      "state": "VT",
+      "counties": [
+        "Lamoille County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 184,
+      "feb_2027_lodging_daily_usd": 184,
+      "mar_2027_lodging_daily_usd": 184,
+      "jan_2027_weekly_stipend_cap_usd": 1890,
+      "feb_2027_weekly_stipend_cap_usd": 1890,
+      "mar_2027_weekly_stipend_cap_usd": 1890
+    },
+    {
+      "destination": "Grand Lake",
+      "state": "CO",
+      "counties": [
+        "Grand County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 182,
+      "feb_2027_lodging_daily_usd": 182,
+      "mar_2027_lodging_daily_usd": 182,
+      "jan_2027_weekly_stipend_cap_usd": 1876,
+      "feb_2027_weekly_stipend_cap_usd": 1876,
+      "mar_2027_weekly_stipend_cap_usd": 1876
+    },
+    {
+      "destination": "Sedona",
+      "state": "AZ",
+      "counties": [
+        "Yavapai County"
+      ],
+      "meals_daily_usd": 92,
+      "jan_2027_lodging_daily_usd": 172,
+      "feb_2027_lodging_daily_usd": 172,
+      "mar_2027_lodging_daily_usd": 282,
+      "jan_2027_weekly_stipend_cap_usd": 1848,
+      "feb_2027_weekly_stipend_cap_usd": 1848,
+      "mar_2027_weekly_stipend_cap_usd": 2618
+    },
+    {
+      "destination": "Truckee",
+      "state": "CA",
+      "counties": [
+        "Nevada County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 178,
+      "feb_2027_lodging_daily_usd": 178,
+      "mar_2027_lodging_daily_usd": 151,
+      "jan_2027_weekly_stipend_cap_usd": 1848,
+      "feb_2027_weekly_stipend_cap_usd": 1848,
+      "mar_2027_weekly_stipend_cap_usd": 1659
+    },
+    {
+      "destination": "Austin",
+      "state": "TX",
+      "counties": [
+        "Travis County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 184,
+      "feb_2027_lodging_daily_usd": 184,
+      "mar_2027_lodging_daily_usd": 184,
+      "jan_2027_weekly_stipend_cap_usd": 1848,
+      "feb_2027_weekly_stipend_cap_usd": 1848,
+      "mar_2027_weekly_stipend_cap_usd": 1848
+    },
+    {
+      "destination": "Dallas",
+      "state": "TX",
+      "counties": [
+        "Dallas County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 184,
+      "feb_2027_lodging_daily_usd": 184,
+      "mar_2027_lodging_daily_usd": 184,
+      "jan_2027_weekly_stipend_cap_usd": 1848,
+      "feb_2027_weekly_stipend_cap_usd": 1848,
+      "mar_2027_weekly_stipend_cap_usd": 1848
+    },
+    {
+      "destination": "Nantucket",
+      "state": "MA",
+      "counties": [
+        "Nantucket County"
+      ],
+      "meals_daily_usd": 92,
+      "jan_2027_lodging_daily_usd": 171,
+      "feb_2027_lodging_daily_usd": 171,
+      "mar_2027_lodging_daily_usd": 171,
+      "jan_2027_weekly_stipend_cap_usd": 1841,
+      "feb_2027_weekly_stipend_cap_usd": 1841,
+      "mar_2027_weekly_stipend_cap_usd": 1841
+    },
+    {
+      "destination": "Denver / Aurora",
+      "state": "CO",
+      "counties": [
+        "Jefferson County",
+        "Arapahoe County",
+        "Adams County",
+        "Denver County"
+      ],
+      "meals_daily_usd": 92,
+      "jan_2027_lodging_daily_usd": 170,
+      "feb_2027_lodging_daily_usd": 170,
+      "mar_2027_lodging_daily_usd": 170,
+      "jan_2027_weekly_stipend_cap_usd": 1834,
+      "feb_2027_weekly_stipend_cap_usd": 1834,
+      "mar_2027_weekly_stipend_cap_usd": 1834
+    },
+    {
+      "destination": "Jekyll Island / Brunswick",
+      "state": "GA",
+      "counties": [
+        "Glynn County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 176,
+      "feb_2027_lodging_daily_usd": 176,
+      "mar_2027_lodging_daily_usd": 230,
+      "jan_2027_weekly_stipend_cap_usd": 1834,
+      "feb_2027_weekly_stipend_cap_usd": 1834,
+      "mar_2027_weekly_stipend_cap_usd": 2212
+    },
+    {
+      "destination": "Boise",
+      "state": "ID",
+      "counties": [
+        "Ada County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 176,
+      "feb_2027_lodging_daily_usd": 176,
+      "mar_2027_lodging_daily_usd": 176,
+      "jan_2027_weekly_stipend_cap_usd": 1834,
+      "feb_2027_weekly_stipend_cap_usd": 1834,
+      "mar_2027_weekly_stipend_cap_usd": 1834
+    },
+    {
+      "destination": "Mill Valley / San Rafael / Novato",
+      "state": "CA",
+      "counties": [
+        "Marin County"
+      ],
+      "meals_daily_usd": 92,
+      "jan_2027_lodging_daily_usd": 169,
+      "feb_2027_lodging_daily_usd": 169,
+      "mar_2027_lodging_daily_usd": 169,
+      "jan_2027_weekly_stipend_cap_usd": 1827,
+      "feb_2027_weekly_stipend_cap_usd": 1827,
+      "mar_2027_weekly_stipend_cap_usd": 1827
+    },
+    {
+      "destination": "Tarrytown / White Plains / New Rochelle",
+      "state": "NY",
+      "counties": [
+        "Westchester County"
+      ],
+      "meals_daily_usd": 92,
+      "jan_2027_lodging_daily_usd": 168,
+      "feb_2027_lodging_daily_usd": 168,
+      "mar_2027_lodging_daily_usd": 168,
+      "jan_2027_weekly_stipend_cap_usd": 1820,
+      "feb_2027_weekly_stipend_cap_usd": 1820,
+      "mar_2027_weekly_stipend_cap_usd": 1820
+    },
+    {
+      "destination": "Las Vegas",
+      "state": "NV",
+      "counties": [
+        "Clark County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 173,
+      "feb_2027_lodging_daily_usd": 173,
+      "mar_2027_lodging_daily_usd": 173,
+      "jan_2027_weekly_stipend_cap_usd": 1813,
+      "feb_2027_weekly_stipend_cap_usd": 1813,
+      "mar_2027_weekly_stipend_cap_usd": 1813
+    },
+    {
+      "destination": "Orlando",
+      "state": "FL",
+      "counties": [
+        "Orange County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 178,
+      "feb_2027_lodging_daily_usd": 178,
+      "mar_2027_lodging_daily_usd": 178,
+      "jan_2027_weekly_stipend_cap_usd": 1806,
+      "feb_2027_weekly_stipend_cap_usd": 1806,
+      "mar_2027_weekly_stipend_cap_usd": 1806
+    },
+    {
+      "destination": "St. Augustine",
+      "state": "FL",
+      "counties": [
+        "St. Johns County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 178,
+      "feb_2027_lodging_daily_usd": 178,
+      "mar_2027_lodging_daily_usd": 178,
+      "jan_2027_weekly_stipend_cap_usd": 1806,
+      "feb_2027_weekly_stipend_cap_usd": 1806,
+      "mar_2027_weekly_stipend_cap_usd": 1806
+    },
+    {
+      "destination": "Floral Park / Garden City / Great Neck",
+      "state": "NY",
+      "counties": [
+        "Nassau County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 172,
+      "feb_2027_lodging_daily_usd": 172,
+      "mar_2027_lodging_daily_usd": 172,
+      "jan_2027_weekly_stipend_cap_usd": 1806,
+      "feb_2027_weekly_stipend_cap_usd": 1806,
+      "mar_2027_weekly_stipend_cap_usd": 1806
+    },
+    {
+      "destination": "Manchester",
+      "state": "VT",
+      "counties": [
+        "Bennington County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 171,
+      "feb_2027_lodging_daily_usd": 171,
+      "mar_2027_lodging_daily_usd": 171,
+      "jan_2027_weekly_stipend_cap_usd": 1799,
+      "feb_2027_weekly_stipend_cap_usd": 1799,
+      "mar_2027_weekly_stipend_cap_usd": 1799
+    },
+    {
+      "destination": "San Luis Obispo",
+      "state": "CA",
+      "counties": [
+        "San Luis Obispo County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 170,
+      "feb_2027_lodging_daily_usd": 170,
+      "mar_2027_lodging_daily_usd": 170,
+      "jan_2027_weekly_stipend_cap_usd": 1792,
+      "feb_2027_weekly_stipend_cap_usd": 1792,
+      "mar_2027_weekly_stipend_cap_usd": 1792
+    },
+    {
+      "destination": "Lake Placid",
+      "state": "NY",
+      "counties": [
+        "Essex County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 170,
+      "feb_2027_lodging_daily_usd": 170,
+      "mar_2027_lodging_daily_usd": 145,
+      "jan_2027_weekly_stipend_cap_usd": 1792,
+      "feb_2027_weekly_stipend_cap_usd": 1792,
+      "mar_2027_weekly_stipend_cap_usd": 1617
+    },
+    {
+      "destination": "Cincinnati",
+      "state": "OH",
+      "counties": [
+        "Hamilton County",
+        "Clermont County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 170,
+      "feb_2027_lodging_daily_usd": 170,
+      "mar_2027_lodging_daily_usd": 170,
+      "jan_2027_weekly_stipend_cap_usd": 1792,
+      "feb_2027_weekly_stipend_cap_usd": 1792,
+      "mar_2027_weekly_stipend_cap_usd": 1792
+    },
+    {
+      "destination": "Kenton",
+      "state": "KY",
+      "counties": [
+        "Kenton County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 170,
+      "feb_2027_lodging_daily_usd": 170,
+      "mar_2027_lodging_daily_usd": 170,
+      "jan_2027_weekly_stipend_cap_usd": 1792,
+      "feb_2027_weekly_stipend_cap_usd": 1792,
+      "mar_2027_weekly_stipend_cap_usd": 1792
+    },
+    {
+      "destination": "Baltimore City",
+      "state": "MD",
+      "counties": [
+        "Baltimore City"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 166,
+      "feb_2027_lodging_daily_usd": 166,
+      "mar_2027_lodging_daily_usd": 166,
+      "jan_2027_weekly_stipend_cap_usd": 1764,
+      "feb_2027_weekly_stipend_cap_usd": 1764,
+      "mar_2027_weekly_stipend_cap_usd": 1764
+    },
+    {
+      "destination": "Phoenix / Scottsdale",
+      "state": "AZ",
+      "counties": [
+        "Maricopa County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 165,
+      "feb_2027_lodging_daily_usd": 232,
+      "mar_2027_lodging_daily_usd": 232,
+      "jan_2027_weekly_stipend_cap_usd": 1757,
+      "feb_2027_weekly_stipend_cap_usd": 2226,
+      "mar_2027_weekly_stipend_cap_usd": 2226
+    },
+    {
+      "destination": "Newark",
+      "state": "NJ",
+      "counties": [
+        "Hudson County",
+        "Essex County",
+        "Bergen County",
+        "Passaic County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 164,
+      "feb_2027_lodging_daily_usd": 164,
+      "mar_2027_lodging_daily_usd": 164,
+      "jan_2027_weekly_stipend_cap_usd": 1750,
+      "feb_2027_weekly_stipend_cap_usd": 1750,
+      "mar_2027_weekly_stipend_cap_usd": 1750
+    },
+    {
+      "destination": "Santa Rosa",
+      "state": "CA",
+      "counties": [
+        "Sonoma County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 163,
+      "feb_2027_lodging_daily_usd": 163,
+      "mar_2027_lodging_daily_usd": 163,
+      "jan_2027_weekly_stipend_cap_usd": 1743,
+      "feb_2027_weekly_stipend_cap_usd": 1743,
+      "mar_2027_weekly_stipend_cap_usd": 1743
+    },
+    {
+      "destination": "Big Sky / West Yellowstone/Gardiner",
+      "state": "MT",
+      "counties": [
+        "Park County",
+        "Gallatin County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 169,
+      "feb_2027_lodging_daily_usd": 169,
+      "mar_2027_lodging_daily_usd": 169,
+      "jan_2027_weekly_stipend_cap_usd": 1743,
+      "feb_2027_weekly_stipend_cap_usd": 1743,
+      "mar_2027_weekly_stipend_cap_usd": 1743
+    },
+    {
+      "destination": "Riverhead / Ronkonkoma / Melville",
+      "state": "NY",
+      "counties": [
+        "Suffolk County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 163,
+      "feb_2027_lodging_daily_usd": 163,
+      "mar_2027_lodging_daily_usd": 163,
+      "jan_2027_weekly_stipend_cap_usd": 1743,
+      "feb_2027_weekly_stipend_cap_usd": 1743,
+      "mar_2027_weekly_stipend_cap_usd": 1743
+    },
+    {
+      "destination": "Cleveland",
+      "state": "OH",
+      "counties": [
+        "Cuyahoga County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 167,
+      "feb_2027_lodging_daily_usd": 167,
+      "mar_2027_lodging_daily_usd": 167,
+      "jan_2027_weekly_stipend_cap_usd": 1729,
+      "feb_2027_weekly_stipend_cap_usd": 1729,
+      "mar_2027_weekly_stipend_cap_usd": 1729
+    },
+    {
+      "destination": "Portland",
+      "state": "OR",
+      "counties": [
+        "Multnomah County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 161,
+      "feb_2027_lodging_daily_usd": 161,
+      "mar_2027_lodging_daily_usd": 161,
+      "jan_2027_weekly_stipend_cap_usd": 1729,
+      "feb_2027_weekly_stipend_cap_usd": 1729,
+      "mar_2027_weekly_stipend_cap_usd": 1729
+    },
+    {
+      "destination": "Vancouver",
+      "state": "WA",
+      "counties": [
+        "Cowlitz County",
+        "Clark County",
+        "Skamania County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 161,
+      "feb_2027_lodging_daily_usd": 161,
+      "mar_2027_lodging_daily_usd": 161,
+      "jan_2027_weekly_stipend_cap_usd": 1729,
+      "feb_2027_weekly_stipend_cap_usd": 1729,
+      "mar_2027_weekly_stipend_cap_usd": 1729
+    },
+    {
+      "destination": "Duluth",
+      "state": "MN",
+      "counties": [
+        "St Louis County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 159,
+      "feb_2027_lodging_daily_usd": 159,
+      "mar_2027_lodging_daily_usd": 159,
+      "jan_2027_weekly_stipend_cap_usd": 1715,
+      "feb_2027_weekly_stipend_cap_usd": 1715,
+      "mar_2027_weekly_stipend_cap_usd": 1715
+    },
+    {
+      "destination": "Minneapolis / St. Paul",
+      "state": "MN",
+      "counties": [
+        "Ramsey County",
+        "Hennepin County"
+      ],
+      "meals_daily_usd": 92,
+      "jan_2027_lodging_daily_usd": 153,
+      "feb_2027_lodging_daily_usd": 153,
+      "mar_2027_lodging_daily_usd": 153,
+      "jan_2027_weekly_stipend_cap_usd": 1715,
+      "feb_2027_weekly_stipend_cap_usd": 1715,
+      "mar_2027_weekly_stipend_cap_usd": 1715
+    },
+    {
+      "destination": "Oakland",
+      "state": "CA",
+      "counties": [
+        "Alameda County"
+      ],
+      "meals_daily_usd": 92,
+      "jan_2027_lodging_daily_usd": 152,
+      "feb_2027_lodging_daily_usd": 152,
+      "mar_2027_lodging_daily_usd": 152,
+      "jan_2027_weekly_stipend_cap_usd": 1708,
+      "feb_2027_weekly_stipend_cap_usd": 1708,
+      "mar_2027_weekly_stipend_cap_usd": 1708
+    },
+    {
+      "destination": "Toms River",
+      "state": "NJ",
+      "counties": [
+        "Ocean County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 169,
+      "feb_2027_lodging_daily_usd": 169,
+      "mar_2027_lodging_daily_usd": 169,
+      "jan_2027_weekly_stipend_cap_usd": 1701,
+      "feb_2027_weekly_stipend_cap_usd": 1701,
+      "mar_2027_weekly_stipend_cap_usd": 1701
+    },
+    {
+      "destination": "Sacramento",
+      "state": "CA",
+      "counties": [
+        "Sacramento County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 156,
+      "feb_2027_lodging_daily_usd": 156,
+      "mar_2027_lodging_daily_usd": 156,
+      "jan_2027_weekly_stipend_cap_usd": 1694,
+      "feb_2027_weekly_stipend_cap_usd": 1694,
+      "mar_2027_weekly_stipend_cap_usd": 1694
+    },
+    {
+      "destination": "Bridgeport / Danbury",
+      "state": "CT",
+      "counties": [
+        "Fairfield County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 156,
+      "feb_2027_lodging_daily_usd": 156,
+      "mar_2027_lodging_daily_usd": 156,
+      "jan_2027_weekly_stipend_cap_usd": 1694,
+      "feb_2027_weekly_stipend_cap_usd": 1694,
+      "mar_2027_weekly_stipend_cap_usd": 1694
+    },
+    {
+      "destination": "New Orleans",
+      "state": "LA",
+      "counties": [
+        "Jefferson Parish",
+        "Orleans Parish"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 162,
+      "feb_2027_lodging_daily_usd": 188,
+      "mar_2027_lodging_daily_usd": 188,
+      "jan_2027_weekly_stipend_cap_usd": 1694,
+      "feb_2027_weekly_stipend_cap_usd": 1876,
+      "mar_2027_weekly_stipend_cap_usd": 1876
+    },
+    {
+      "destination": "St. Louis",
+      "state": "MO",
+      "counties": [
+        "St. Louis County",
+        "St. Louis City",
+        "St. Charles County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 156,
+      "feb_2027_lodging_daily_usd": 156,
+      "mar_2027_lodging_daily_usd": 156,
+      "jan_2027_weekly_stipend_cap_usd": 1694,
+      "feb_2027_weekly_stipend_cap_usd": 1694,
+      "mar_2027_weekly_stipend_cap_usd": 1694
+    },
+    {
+      "destination": "East St. Louis / O'Fallon / Fairview Heights",
+      "state": "IL",
+      "counties": [
+        "St. Clair County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 156,
+      "feb_2027_lodging_daily_usd": 156,
+      "mar_2027_lodging_daily_usd": 156,
+      "jan_2027_weekly_stipend_cap_usd": 1694,
+      "feb_2027_weekly_stipend_cap_usd": 1694,
+      "mar_2027_weekly_stipend_cap_usd": 1694
+    },
+    {
+      "destination": "Providence / Bristol",
+      "state": "RI",
+      "counties": [
+        "Providence County",
+        "Bristol County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 161,
+      "feb_2027_lodging_daily_usd": 161,
+      "mar_2027_lodging_daily_usd": 161,
+      "jan_2027_weekly_stipend_cap_usd": 1687,
+      "feb_2027_weekly_stipend_cap_usd": 1687,
+      "mar_2027_weekly_stipend_cap_usd": 1687
+    },
+    {
+      "destination": "Richmond",
+      "state": "VA",
+      "counties": [
+        "Richmond City"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 161,
+      "feb_2027_lodging_daily_usd": 161,
+      "mar_2027_lodging_daily_usd": 161,
+      "jan_2027_weekly_stipend_cap_usd": 1687,
+      "feb_2027_weekly_stipend_cap_usd": 1687,
+      "mar_2027_weekly_stipend_cap_usd": 1687
+    },
+    {
+      "destination": "Montpelier",
+      "state": "VT",
+      "counties": [
+        "Washington County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 167,
+      "feb_2027_lodging_daily_usd": 167,
+      "mar_2027_lodging_daily_usd": 167,
+      "jan_2027_weekly_stipend_cap_usd": 1687,
+      "feb_2027_weekly_stipend_cap_usd": 1687,
+      "mar_2027_weekly_stipend_cap_usd": 1687
+    },
+    {
+      "destination": "Cocoa Beach",
+      "state": "FL",
+      "counties": [
+        "Brevard County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 166,
+      "feb_2027_lodging_daily_usd": 212,
+      "mar_2027_lodging_daily_usd": 212,
+      "jan_2027_weekly_stipend_cap_usd": 1680,
+      "feb_2027_weekly_stipend_cap_usd": 2002,
+      "mar_2027_weekly_stipend_cap_usd": 2002
+    },
+    {
+      "destination": "Chicago",
+      "state": "IL",
+      "counties": [
+        "Lake County",
+        "Cook County"
+      ],
+      "meals_daily_usd": 92,
+      "jan_2027_lodging_daily_usd": 148,
+      "feb_2027_lodging_daily_usd": 148,
+      "mar_2027_lodging_daily_usd": 148,
+      "jan_2027_weekly_stipend_cap_usd": 1680,
+      "feb_2027_weekly_stipend_cap_usd": 1680,
+      "mar_2027_weekly_stipend_cap_usd": 1680
+    },
+    {
+      "destination": "Daytona Beach",
+      "state": "FL",
+      "counties": [
+        "Volusia County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 158,
+      "feb_2027_lodging_daily_usd": 158,
+      "mar_2027_lodging_daily_usd": 158,
+      "jan_2027_weekly_stipend_cap_usd": 1666,
+      "feb_2027_weekly_stipend_cap_usd": 1666,
+      "mar_2027_weekly_stipend_cap_usd": 1666
+    },
+    {
+      "destination": "Burlington / Woburn",
+      "state": "MA",
+      "counties": [
+        "Middlesex County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 152,
+      "feb_2027_lodging_daily_usd": 152,
+      "mar_2027_lodging_daily_usd": 152,
+      "jan_2027_weekly_stipend_cap_usd": 1666,
+      "feb_2027_weekly_stipend_cap_usd": 1666,
+      "mar_2027_weekly_stipend_cap_usd": 1666
+    },
+    {
+      "destination": "Carlsbad",
+      "state": "NM",
+      "counties": [
+        "Eddy County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 164,
+      "feb_2027_lodging_daily_usd": 164,
+      "mar_2027_lodging_daily_usd": 164,
+      "jan_2027_weekly_stipend_cap_usd": 1666,
+      "feb_2027_weekly_stipend_cap_usd": 1666,
+      "mar_2027_weekly_stipend_cap_usd": 1666
+    },
+    {
+      "destination": "Bakersfield / Ridgecrest",
+      "state": "CA",
+      "counties": [
+        "Kern County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 164,
+      "feb_2027_lodging_daily_usd": 164,
+      "mar_2027_lodging_daily_usd": 164,
+      "jan_2027_weekly_stipend_cap_usd": 1666,
+      "feb_2027_weekly_stipend_cap_usd": 1666,
+      "mar_2027_weekly_stipend_cap_usd": 1666
+    },
+    {
+      "destination": "Bradenton",
+      "state": "FL",
+      "counties": [
+        "Manatee County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 157,
+      "feb_2027_lodging_daily_usd": 237,
+      "mar_2027_lodging_daily_usd": 237,
+      "jan_2027_weekly_stipend_cap_usd": 1659,
+      "feb_2027_weekly_stipend_cap_usd": 2219,
+      "mar_2027_weekly_stipend_cap_usd": 2219
+    },
+    {
+      "destination": "Northampton",
+      "state": "MA",
+      "counties": [
+        "Hampshire County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 157,
+      "feb_2027_lodging_daily_usd": 157,
+      "mar_2027_lodging_daily_usd": 157,
+      "jan_2027_weekly_stipend_cap_usd": 1659,
+      "feb_2027_weekly_stipend_cap_usd": 1659,
+      "mar_2027_weekly_stipend_cap_usd": 1659
+    },
+    {
+      "destination": "Princeton / Trenton",
+      "state": "NJ",
+      "counties": [
+        "Mercer County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 151,
+      "feb_2027_lodging_daily_usd": 151,
+      "mar_2027_lodging_daily_usd": 151,
+      "jan_2027_weekly_stipend_cap_usd": 1659,
+      "feb_2027_weekly_stipend_cap_usd": 1659,
+      "mar_2027_weekly_stipend_cap_usd": 1659
+    },
+    {
+      "destination": "Crested Butte / Gunnison",
+      "state": "CO",
+      "counties": [
+        "Gunnison County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 150,
+      "feb_2027_lodging_daily_usd": 150,
+      "mar_2027_lodging_daily_usd": 150,
+      "jan_2027_weekly_stipend_cap_usd": 1652,
+      "feb_2027_weekly_stipend_cap_usd": 1652,
+      "mar_2027_weekly_stipend_cap_usd": 1652
+    },
+    {
+      "destination": "Incline Village / Reno / Sparks",
+      "state": "NV",
+      "counties": [
+        "Washoe County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 156,
+      "feb_2027_lodging_daily_usd": 156,
+      "mar_2027_lodging_daily_usd": 156,
+      "jan_2027_weekly_stipend_cap_usd": 1652,
+      "feb_2027_weekly_stipend_cap_usd": 1652,
+      "mar_2027_weekly_stipend_cap_usd": 1652
+    },
+    {
+      "destination": "Santa Cruz",
+      "state": "CA",
+      "counties": [
+        "Santa Cruz County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 149,
+      "feb_2027_lodging_daily_usd": 149,
+      "mar_2027_lodging_daily_usd": 149,
+      "jan_2027_weekly_stipend_cap_usd": 1645,
+      "feb_2027_weekly_stipend_cap_usd": 1645,
+      "mar_2027_weekly_stipend_cap_usd": 1645
+    },
+    {
+      "destination": "New London / Groton",
+      "state": "CT",
+      "counties": [
+        "New London County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 149,
+      "feb_2027_lodging_daily_usd": 149,
+      "mar_2027_lodging_daily_usd": 149,
+      "jan_2027_weekly_stipend_cap_usd": 1645,
+      "feb_2027_weekly_stipend_cap_usd": 1645,
+      "mar_2027_weekly_stipend_cap_usd": 1645
+    },
+    {
+      "destination": "Tampa / St. Petersburg",
+      "state": "FL",
+      "counties": [
+        "Hillsborough County",
+        "Pinellas County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 155,
+      "feb_2027_lodging_daily_usd": 212,
+      "mar_2027_lodging_daily_usd": 212,
+      "jan_2027_weekly_stipend_cap_usd": 1645,
+      "feb_2027_weekly_stipend_cap_usd": 2044,
+      "mar_2027_weekly_stipend_cap_usd": 2044
+    },
+    {
+      "destination": "Death Valley",
+      "state": "CA",
+      "counties": [
+        "Inyo County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 154,
+      "feb_2027_lodging_daily_usd": 154,
+      "mar_2027_lodging_daily_usd": 154,
+      "jan_2027_weekly_stipend_cap_usd": 1638,
+      "feb_2027_weekly_stipend_cap_usd": 1638,
+      "mar_2027_weekly_stipend_cap_usd": 1638
+    },
+    {
+      "destination": "Stuart",
+      "state": "FL",
+      "counties": [
+        "Martin County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 154,
+      "feb_2027_lodging_daily_usd": 238,
+      "mar_2027_lodging_daily_usd": 238,
+      "jan_2027_weekly_stipend_cap_usd": 1638,
+      "feb_2027_weekly_stipend_cap_usd": 2226,
+      "mar_2027_weekly_stipend_cap_usd": 2226
+    },
+    {
+      "destination": "Detroit",
+      "state": "MI",
+      "counties": [
+        "Wayne County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 160,
+      "feb_2027_lodging_daily_usd": 160,
+      "mar_2027_lodging_daily_usd": 160,
+      "jan_2027_weekly_stipend_cap_usd": 1638,
+      "feb_2027_weekly_stipend_cap_usd": 1638,
+      "mar_2027_weekly_stipend_cap_usd": 1638
+    },
+    {
+      "destination": "Eatontown / Freehold",
+      "state": "NJ",
+      "counties": [
+        "Monmouth County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 148,
+      "feb_2027_lodging_daily_usd": 148,
+      "mar_2027_lodging_daily_usd": 148,
+      "jan_2027_weekly_stipend_cap_usd": 1638,
+      "feb_2027_weekly_stipend_cap_usd": 1638,
+      "mar_2027_weekly_stipend_cap_usd": 1638
+    },
+    {
+      "destination": "Antioch / Brentwood / Concord",
+      "state": "CA",
+      "counties": [
+        "Contra Costa County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 147,
+      "feb_2027_lodging_daily_usd": 147,
+      "mar_2027_lodging_daily_usd": 147,
+      "jan_2027_weekly_stipend_cap_usd": 1631,
+      "feb_2027_weekly_stipend_cap_usd": 1631,
+      "mar_2027_weekly_stipend_cap_usd": 1631
+    },
+    {
+      "destination": "Savannah",
+      "state": "GA",
+      "counties": [
+        "Chatham County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 153,
+      "feb_2027_lodging_daily_usd": 153,
+      "mar_2027_lodging_daily_usd": 186,
+      "jan_2027_weekly_stipend_cap_usd": 1631,
+      "feb_2027_weekly_stipend_cap_usd": 1631,
+      "mar_2027_weekly_stipend_cap_usd": 1862
+    },
+    {
+      "destination": "Chapel Hill",
+      "state": "NC",
+      "counties": [
+        "Orange County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 153,
+      "feb_2027_lodging_daily_usd": 153,
+      "mar_2027_lodging_daily_usd": 153,
+      "jan_2027_weekly_stipend_cap_usd": 1631,
+      "feb_2027_weekly_stipend_cap_usd": 1631,
+      "mar_2027_weekly_stipend_cap_usd": 1631
+    },
+    {
+      "destination": "Sarasota",
+      "state": "FL",
+      "counties": [
+        "Sarasota County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 146,
+      "feb_2027_lodging_daily_usd": 205,
+      "mar_2027_lodging_daily_usd": 205,
+      "jan_2027_weekly_stipend_cap_usd": 1624,
+      "feb_2027_weekly_stipend_cap_usd": 2037,
+      "mar_2027_weekly_stipend_cap_usd": 2037
+    },
+    {
+      "destination": "Salt Lake City",
+      "state": "UT",
+      "counties": [
+        "Salt Lake County",
+        "Tooele County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 152,
+      "feb_2027_lodging_daily_usd": 152,
+      "mar_2027_lodging_daily_usd": 152,
+      "jan_2027_weekly_stipend_cap_usd": 1624,
+      "feb_2027_weekly_stipend_cap_usd": 1624,
+      "mar_2027_weekly_stipend_cap_usd": 1624
+    },
+    {
+      "destination": "Seaside",
+      "state": "OR",
+      "counties": [
+        "Clatsop County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 145,
+      "feb_2027_lodging_daily_usd": 145,
+      "mar_2027_lodging_daily_usd": 145,
+      "jan_2027_weekly_stipend_cap_usd": 1617,
+      "feb_2027_weekly_stipend_cap_usd": 1617,
+      "mar_2027_weekly_stipend_cap_usd": 1617
+    },
+    {
+      "destination": "Hershey",
+      "state": "PA",
+      "counties": [
+        "Dauphin County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 151,
+      "feb_2027_lodging_daily_usd": 151,
+      "mar_2027_lodging_daily_usd": 151,
+      "jan_2027_weekly_stipend_cap_usd": 1617,
+      "feb_2027_weekly_stipend_cap_usd": 1617,
+      "mar_2027_weekly_stipend_cap_usd": 1617
+    },
+    {
+      "destination": "Jamestown / Middletown / Newport",
+      "state": "RI",
+      "counties": [
+        "Newport County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 150,
+      "feb_2027_lodging_daily_usd": 150,
+      "mar_2027_lodging_daily_usd": 150,
+      "jan_2027_weekly_stipend_cap_usd": 1610,
+      "feb_2027_weekly_stipend_cap_usd": 1610,
+      "mar_2027_weekly_stipend_cap_usd": 1610
+    },
+    {
+      "destination": "Bar Harbor / Rockport",
+      "state": "ME",
+      "counties": [
+        "Hancock County",
+        "Knox County"
+      ],
+      "meals_daily_usd": 92,
+      "jan_2027_lodging_daily_usd": 137,
+      "feb_2027_lodging_daily_usd": 137,
+      "mar_2027_lodging_daily_usd": 137,
+      "jan_2027_weekly_stipend_cap_usd": 1603,
+      "feb_2027_weekly_stipend_cap_usd": 1603,
+      "mar_2027_weekly_stipend_cap_usd": 1603
+    },
+    {
+      "destination": "Olympia / Tumwater",
+      "state": "WA",
+      "counties": [
+        "Thurston County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 149,
+      "feb_2027_lodging_daily_usd": 149,
+      "mar_2027_lodging_daily_usd": 149,
+      "jan_2027_weekly_stipend_cap_usd": 1603,
+      "feb_2027_weekly_stipend_cap_usd": 1603,
+      "mar_2027_weekly_stipend_cap_usd": 1603
+    },
+    {
+      "destination": "Tacoma",
+      "state": "WA",
+      "counties": [
+        "Pierce County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 143,
+      "feb_2027_lodging_daily_usd": 143,
+      "mar_2027_lodging_daily_usd": 143,
+      "jan_2027_weekly_stipend_cap_usd": 1603,
+      "feb_2027_weekly_stipend_cap_usd": 1603,
+      "mar_2027_weekly_stipend_cap_usd": 1603
+    },
+    {
+      "destination": "West Sacramento / Davis",
+      "state": "CA",
+      "counties": [
+        "Yolo County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 148,
+      "feb_2027_lodging_daily_usd": 148,
+      "mar_2027_lodging_daily_usd": 148,
+      "jan_2027_weekly_stipend_cap_usd": 1596,
+      "feb_2027_weekly_stipend_cap_usd": 1596,
+      "mar_2027_weekly_stipend_cap_usd": 1596
+    },
+    {
+      "destination": "Athens",
+      "state": "GA",
+      "counties": [
+        "Clarke County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 154,
+      "feb_2027_lodging_daily_usd": 154,
+      "mar_2027_lodging_daily_usd": 154,
+      "jan_2027_weekly_stipend_cap_usd": 1596,
+      "feb_2027_weekly_stipend_cap_usd": 1596,
+      "mar_2027_weekly_stipend_cap_usd": 1596
+    },
+    {
+      "destination": "Pittsfield",
+      "state": "MA",
+      "counties": [
+        "Berkshire County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 142,
+      "feb_2027_lodging_daily_usd": 142,
+      "mar_2027_lodging_daily_usd": 142,
+      "jan_2027_weekly_stipend_cap_usd": 1596,
+      "feb_2027_weekly_stipend_cap_usd": 1596,
+      "mar_2027_weekly_stipend_cap_usd": 1596
+    },
+    {
+      "destination": "Parsippany",
+      "state": "NJ",
+      "counties": [
+        "Morris County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 148,
+      "feb_2027_lodging_daily_usd": 148,
+      "mar_2027_lodging_daily_usd": 148,
+      "jan_2027_weekly_stipend_cap_usd": 1596,
+      "feb_2027_weekly_stipend_cap_usd": 1596,
+      "mar_2027_weekly_stipend_cap_usd": 1596
+    },
+    {
+      "destination": "Cambridge / St. Michaels",
+      "state": "MD",
+      "counties": [
+        "Dorchester County",
+        "Talbot County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 147,
+      "feb_2027_lodging_daily_usd": 147,
+      "mar_2027_lodging_daily_usd": 147,
+      "jan_2027_weekly_stipend_cap_usd": 1589,
+      "feb_2027_weekly_stipend_cap_usd": 1589,
+      "mar_2027_weekly_stipend_cap_usd": 1589
+    },
+    {
+      "destination": "Somerset",
+      "state": "NJ",
+      "counties": [
+        "Somerset County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 147,
+      "feb_2027_lodging_daily_usd": 147,
+      "mar_2027_lodging_daily_usd": 147,
+      "jan_2027_weekly_stipend_cap_usd": 1589,
+      "feb_2027_weekly_stipend_cap_usd": 1589,
+      "mar_2027_weekly_stipend_cap_usd": 1589
+    },
+    {
+      "destination": "Kingston",
+      "state": "NY",
+      "counties": [
+        "Ulster County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 141,
+      "feb_2027_lodging_daily_usd": 141,
+      "mar_2027_lodging_daily_usd": 141,
+      "jan_2027_weekly_stipend_cap_usd": 1589,
+      "feb_2027_weekly_stipend_cap_usd": 1589,
+      "mar_2027_weekly_stipend_cap_usd": 1589
+    },
+    {
+      "destination": "Hartford",
+      "state": "CT",
+      "counties": [
+        "Hartford County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 146,
+      "feb_2027_lodging_daily_usd": 146,
+      "mar_2027_lodging_daily_usd": 146,
+      "jan_2027_weekly_stipend_cap_usd": 1582,
+      "feb_2027_weekly_stipend_cap_usd": 1582,
+      "mar_2027_weekly_stipend_cap_usd": 1582
+    },
+    {
+      "destination": "Quincy",
+      "state": "MA",
+      "counties": [
+        "Norfolk County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 146,
+      "feb_2027_lodging_daily_usd": 146,
+      "mar_2027_lodging_daily_usd": 146,
+      "jan_2027_weekly_stipend_cap_usd": 1582,
+      "feb_2027_weekly_stipend_cap_usd": 1582,
+      "mar_2027_weekly_stipend_cap_usd": 1582
+    },
+    {
+      "destination": "Eugene / Florence",
+      "state": "OR",
+      "counties": [
+        "Lane County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 146,
+      "feb_2027_lodging_daily_usd": 146,
+      "mar_2027_lodging_daily_usd": 146,
+      "jan_2027_weekly_stipend_cap_usd": 1582,
+      "feb_2027_weekly_stipend_cap_usd": 1582,
+      "mar_2027_weekly_stipend_cap_usd": 1582
+    },
+    {
+      "destination": "Ithaca",
+      "state": "NY",
+      "counties": [
+        "Tompkins County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 145,
+      "feb_2027_lodging_daily_usd": 145,
+      "mar_2027_lodging_daily_usd": 145,
+      "jan_2027_weekly_stipend_cap_usd": 1575,
+      "feb_2027_weekly_stipend_cap_usd": 1575,
+      "mar_2027_weekly_stipend_cap_usd": 1575
+    },
+    {
+      "destination": "Falmouth",
+      "state": "MA",
+      "counties": [
+        "Barnstable County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 138,
+      "feb_2027_lodging_daily_usd": 138,
+      "mar_2027_lodging_daily_usd": 138,
+      "jan_2027_weekly_stipend_cap_usd": 1568,
+      "feb_2027_weekly_stipend_cap_usd": 1568,
+      "mar_2027_weekly_stipend_cap_usd": 1568
+    },
+    {
+      "destination": "Lebanon / Lincoln / West Lebanon",
+      "state": "NH",
+      "counties": [
+        "Grafton County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 150,
+      "feb_2027_lodging_daily_usd": 150,
+      "mar_2027_lodging_daily_usd": 150,
+      "jan_2027_weekly_stipend_cap_usd": 1568,
+      "feb_2027_weekly_stipend_cap_usd": 1568,
+      "mar_2027_weekly_stipend_cap_usd": 1568
+    },
+    {
+      "destination": "Buffalo",
+      "state": "NY",
+      "counties": [
+        "Erie County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 144,
+      "feb_2027_lodging_daily_usd": 144,
+      "mar_2027_lodging_daily_usd": 144,
+      "jan_2027_weekly_stipend_cap_usd": 1568,
+      "feb_2027_weekly_stipend_cap_usd": 1568,
+      "mar_2027_weekly_stipend_cap_usd": 1568
+    },
+    {
+      "destination": "Pittsburgh",
+      "state": "PA",
+      "counties": [
+        "Allegheny County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 144,
+      "feb_2027_lodging_daily_usd": 144,
+      "mar_2027_lodging_daily_usd": 144,
+      "jan_2027_weekly_stipend_cap_usd": 1568,
+      "feb_2027_weekly_stipend_cap_usd": 1568,
+      "mar_2027_weekly_stipend_cap_usd": 1568
+    },
+    {
+      "destination": "Milwaukee",
+      "state": "WI",
+      "counties": [
+        "Milwaukee County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 144,
+      "feb_2027_lodging_daily_usd": 144,
+      "mar_2027_lodging_daily_usd": 144,
+      "jan_2027_weekly_stipend_cap_usd": 1568,
+      "feb_2027_weekly_stipend_cap_usd": 1568,
+      "mar_2027_weekly_stipend_cap_usd": 1568
+    },
+    {
+      "destination": "Hyannis",
+      "state": "MA",
+      "counties": [
+        "Barnstable County"
+      ],
+      "meals_daily_usd": 92,
+      "jan_2027_lodging_daily_usd": 131,
+      "feb_2027_lodging_daily_usd": 131,
+      "mar_2027_lodging_daily_usd": 131,
+      "jan_2027_weekly_stipend_cap_usd": 1561,
+      "feb_2027_weekly_stipend_cap_usd": 1561,
+      "mar_2027_weekly_stipend_cap_usd": 1561
+    },
+    {
+      "destination": "Charlotte",
+      "state": "NC",
+      "counties": [
+        "Mecklenburg County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 143,
+      "feb_2027_lodging_daily_usd": 143,
+      "mar_2027_lodging_daily_usd": 143,
+      "jan_2027_weekly_stipend_cap_usd": 1561,
+      "feb_2027_weekly_stipend_cap_usd": 1561,
+      "mar_2027_weekly_stipend_cap_usd": 1561
+    },
+    {
+      "destination": "San Antonio",
+      "state": "TX",
+      "counties": [
+        "Bexar County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 149,
+      "feb_2027_lodging_daily_usd": 149,
+      "mar_2027_lodging_daily_usd": 149,
+      "jan_2027_weekly_stipend_cap_usd": 1561,
+      "feb_2027_weekly_stipend_cap_usd": 1561,
+      "mar_2027_weekly_stipend_cap_usd": 1561
+    },
+    {
+      "destination": "Port Angeles / Port Townsend",
+      "state": "WA",
+      "counties": [
+        "Clallam County",
+        "Jefferson County"
+      ],
+      "meals_daily_usd": 92,
+      "jan_2027_lodging_daily_usd": 131,
+      "feb_2027_lodging_daily_usd": 131,
+      "mar_2027_lodging_daily_usd": 131,
+      "jan_2027_weekly_stipend_cap_usd": 1561,
+      "feb_2027_weekly_stipend_cap_usd": 1561,
+      "mar_2027_weekly_stipend_cap_usd": 1561
+    },
+    {
+      "destination": "Fresno",
+      "state": "CA",
+      "counties": [
+        "Fresno County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 136,
+      "feb_2027_lodging_daily_usd": 136,
+      "mar_2027_lodging_daily_usd": 136,
+      "jan_2027_weekly_stipend_cap_usd": 1554,
+      "feb_2027_weekly_stipend_cap_usd": 1554,
+      "mar_2027_weekly_stipend_cap_usd": 1554
+    },
+    {
+      "destination": "Sebring",
+      "state": "FL",
+      "counties": [
+        "Highlands County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 148,
+      "feb_2027_lodging_daily_usd": 236,
+      "mar_2027_lodging_daily_usd": 236,
+      "jan_2027_weekly_stipend_cap_usd": 1554,
+      "feb_2027_weekly_stipend_cap_usd": 2170,
+      "mar_2027_weekly_stipend_cap_usd": 2170
+    },
+    {
+      "destination": "Coeur d'Alene",
+      "state": "ID",
+      "counties": [
+        "Kootenai County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 148,
+      "feb_2027_lodging_daily_usd": 148,
+      "mar_2027_lodging_daily_usd": 148,
+      "jan_2027_weekly_stipend_cap_usd": 1554,
+      "feb_2027_weekly_stipend_cap_usd": 1554,
+      "mar_2027_weekly_stipend_cap_usd": 1554
+    },
+    {
+      "destination": "Charlottesville",
+      "state": "VA",
+      "counties": [
+        "Albemarle County",
+        "Charlottesville County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 142,
+      "feb_2027_lodging_daily_usd": 142,
+      "mar_2027_lodging_daily_usd": 142,
+      "jan_2027_weekly_stipend_cap_usd": 1554,
+      "feb_2027_weekly_stipend_cap_usd": 1554,
+      "mar_2027_weekly_stipend_cap_usd": 1554
+    },
+    {
+      "destination": "Ocean Shores",
+      "state": "WA",
+      "counties": [
+        "Grays Harbor County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 136,
+      "feb_2027_lodging_daily_usd": 136,
+      "mar_2027_lodging_daily_usd": 136,
+      "jan_2027_weekly_stipend_cap_usd": 1554,
+      "feb_2027_weekly_stipend_cap_usd": 1554,
+      "mar_2027_weekly_stipend_cap_usd": 1554
+    },
+    {
+      "destination": "Richland / Pasco",
+      "state": "WA",
+      "counties": [
+        "Benton County",
+        "Franklin County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 136,
+      "feb_2027_lodging_daily_usd": 136,
+      "mar_2027_lodging_daily_usd": 136,
+      "jan_2027_weekly_stipend_cap_usd": 1554,
+      "feb_2027_weekly_stipend_cap_usd": 1554,
+      "mar_2027_weekly_stipend_cap_usd": 1554
+    },
+    {
+      "destination": "Kayenta",
+      "state": "AZ",
+      "counties": [
+        "Navajo County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 147,
+      "feb_2027_lodging_daily_usd": 147,
+      "mar_2027_lodging_daily_usd": 147,
+      "jan_2027_weekly_stipend_cap_usd": 1547,
+      "feb_2027_weekly_stipend_cap_usd": 1547,
+      "mar_2027_weekly_stipend_cap_usd": 1547
+    },
+    {
+      "destination": "Springfield / Cranford / New Providence",
+      "state": "NJ",
+      "counties": [
+        "Union County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 141,
+      "feb_2027_lodging_daily_usd": 141,
+      "mar_2027_lodging_daily_usd": 141,
+      "jan_2027_weekly_stipend_cap_usd": 1547,
+      "feb_2027_weekly_stipend_cap_usd": 1547,
+      "mar_2027_weekly_stipend_cap_usd": 1547
+    },
+    {
+      "destination": "Brentwood / Franklin",
+      "state": "TN",
+      "counties": [
+        "Williamson County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 135,
+      "feb_2027_lodging_daily_usd": 135,
+      "mar_2027_lodging_daily_usd": 135,
+      "jan_2027_weekly_stipend_cap_usd": 1547,
+      "feb_2027_weekly_stipend_cap_usd": 1547,
+      "mar_2027_weekly_stipend_cap_usd": 1547
+    },
+    {
+      "destination": "Huntsville",
+      "state": "AL",
+      "counties": [
+        "Madison County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 146,
+      "feb_2027_lodging_daily_usd": 146,
+      "mar_2027_lodging_daily_usd": 146,
+      "jan_2027_weekly_stipend_cap_usd": 1540,
+      "feb_2027_weekly_stipend_cap_usd": 1540,
+      "mar_2027_weekly_stipend_cap_usd": 1540
+    },
+    {
+      "destination": "Point Arena / Gualala",
+      "state": "CA",
+      "counties": [
+        "Mendocino County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 134,
+      "feb_2027_lodging_daily_usd": 134,
+      "mar_2027_lodging_daily_usd": 134,
+      "jan_2027_weekly_stipend_cap_usd": 1540,
+      "feb_2027_weekly_stipend_cap_usd": 1540,
+      "mar_2027_weekly_stipend_cap_usd": 1540
+    },
+    {
+      "destination": "Indianapolis / Carmel",
+      "state": "IN",
+      "counties": [
+        "Hamilton County",
+        "Marion County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 140,
+      "feb_2027_lodging_daily_usd": 140,
+      "mar_2027_lodging_daily_usd": 140,
+      "jan_2027_weekly_stipend_cap_usd": 1540,
+      "feb_2027_weekly_stipend_cap_usd": 1540,
+      "mar_2027_weekly_stipend_cap_usd": 1540
+    },
+    {
+      "destination": "Worcester",
+      "state": "MA",
+      "counties": [
+        "Worcester County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 140,
+      "feb_2027_lodging_daily_usd": 140,
+      "mar_2027_lodging_daily_usd": 140,
+      "jan_2027_weekly_stipend_cap_usd": 1540,
+      "feb_2027_weekly_stipend_cap_usd": 1540,
+      "mar_2027_weekly_stipend_cap_usd": 1540
+    },
+    {
+      "destination": "Ann Arbor",
+      "state": "MI",
+      "counties": [
+        "Washtenaw County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 140,
+      "feb_2027_lodging_daily_usd": 140,
+      "mar_2027_lodging_daily_usd": 140,
+      "jan_2027_weekly_stipend_cap_usd": 1540,
+      "feb_2027_weekly_stipend_cap_usd": 1540,
+      "mar_2027_weekly_stipend_cap_usd": 1540
+    },
+    {
+      "destination": "White River Junction",
+      "state": "VT",
+      "counties": [
+        "Windsor County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 134,
+      "feb_2027_lodging_daily_usd": 134,
+      "mar_2027_lodging_daily_usd": 134,
+      "jan_2027_weekly_stipend_cap_usd": 1540,
+      "feb_2027_weekly_stipend_cap_usd": 1540,
+      "mar_2027_weekly_stipend_cap_usd": 1540
+    },
+    {
+      "destination": "Kansas City / Overland Park",
+      "state": "KS",
+      "counties": [
+        "Leavenworth County",
+        "Wyandotte County",
+        "Johnson County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 139,
+      "feb_2027_lodging_daily_usd": 139,
+      "mar_2027_lodging_daily_usd": 139,
+      "jan_2027_weekly_stipend_cap_usd": 1533,
+      "feb_2027_weekly_stipend_cap_usd": 1533,
+      "mar_2027_weekly_stipend_cap_usd": 1533
+    },
+    {
+      "destination": "Rochester",
+      "state": "MN",
+      "counties": [
+        "Olmsted County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 139,
+      "feb_2027_lodging_daily_usd": 139,
+      "mar_2027_lodging_daily_usd": 139,
+      "jan_2027_weekly_stipend_cap_usd": 1533,
+      "feb_2027_weekly_stipend_cap_usd": 1533,
+      "mar_2027_weekly_stipend_cap_usd": 1533
+    },
+    {
+      "destination": "Kansas City",
+      "state": "MO",
+      "counties": [
+        "Jackson County",
+        "Cass County",
+        "Platte County",
+        "Clay County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 139,
+      "feb_2027_lodging_daily_usd": 139,
+      "mar_2027_lodging_daily_usd": 139,
+      "jan_2027_weekly_stipend_cap_usd": 1533,
+      "feb_2027_weekly_stipend_cap_usd": 1533,
+      "mar_2027_weekly_stipend_cap_usd": 1533
+    },
+    {
+      "destination": "Laconia",
+      "state": "NH",
+      "counties": [
+        "Belknap County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 145,
+      "feb_2027_lodging_daily_usd": 145,
+      "mar_2027_lodging_daily_usd": 145,
+      "jan_2027_weekly_stipend_cap_usd": 1533,
+      "feb_2027_weekly_stipend_cap_usd": 1533,
+      "mar_2027_weekly_stipend_cap_usd": 1533
+    },
+    {
+      "destination": "Albany",
+      "state": "NY",
+      "counties": [
+        "Albany County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 133,
+      "feb_2027_lodging_daily_usd": 133,
+      "mar_2027_lodging_daily_usd": 133,
+      "jan_2027_weekly_stipend_cap_usd": 1533,
+      "feb_2027_weekly_stipend_cap_usd": 1533,
+      "mar_2027_weekly_stipend_cap_usd": 1533
+    },
+    {
+      "destination": "Lincoln City",
+      "state": "OR",
+      "counties": [
+        "Lincoln County"
+      ],
+      "meals_daily_usd": 92,
+      "jan_2027_lodging_daily_usd": 127,
+      "feb_2027_lodging_daily_usd": 127,
+      "mar_2027_lodging_daily_usd": 127,
+      "jan_2027_weekly_stipend_cap_usd": 1533,
+      "feb_2027_weekly_stipend_cap_usd": 1533,
+      "mar_2027_weekly_stipend_cap_usd": 1533
+    },
+    {
+      "destination": "Gulf Shores",
+      "state": "AL",
+      "counties": [
+        "Baldwin County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 144,
+      "feb_2027_lodging_daily_usd": 144,
+      "mar_2027_lodging_daily_usd": 177,
+      "jan_2027_weekly_stipend_cap_usd": 1526,
+      "feb_2027_weekly_stipend_cap_usd": 1526,
+      "mar_2027_weekly_stipend_cap_usd": 1757
+    },
+    {
+      "destination": "Tahoe City",
+      "state": "CA",
+      "counties": [
+        "Placer County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 132,
+      "feb_2027_lodging_daily_usd": 132,
+      "mar_2027_lodging_daily_usd": 132,
+      "jan_2027_weekly_stipend_cap_usd": 1526,
+      "feb_2027_weekly_stipend_cap_usd": 1526,
+      "mar_2027_weekly_stipend_cap_usd": 1526
+    },
+    {
+      "destination": "Tallahassee",
+      "state": "FL",
+      "counties": [
+        "Leon County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 138,
+      "feb_2027_lodging_daily_usd": 138,
+      "mar_2027_lodging_daily_usd": 138,
+      "jan_2027_weekly_stipend_cap_usd": 1526,
+      "feb_2027_weekly_stipend_cap_usd": 1526,
+      "mar_2027_weekly_stipend_cap_usd": 1526
+    },
+    {
+      "destination": "Columbus",
+      "state": "OH",
+      "counties": [
+        "Franklin County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 138,
+      "feb_2027_lodging_daily_usd": 138,
+      "mar_2027_lodging_daily_usd": 138,
+      "jan_2027_weekly_stipend_cap_usd": 1526,
+      "feb_2027_weekly_stipend_cap_usd": 1526,
+      "mar_2027_weekly_stipend_cap_usd": 1526
+    },
+    {
+      "destination": "Beaverton",
+      "state": "OR",
+      "counties": [
+        "Washington County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 138,
+      "feb_2027_lodging_daily_usd": 138,
+      "mar_2027_lodging_daily_usd": 138,
+      "jan_2027_weekly_stipend_cap_usd": 1526,
+      "feb_2027_weekly_stipend_cap_usd": 1526,
+      "mar_2027_weekly_stipend_cap_usd": 1526
+    },
+    {
+      "destination": "Oakhurst",
+      "state": "CA",
+      "counties": [
+        "Madera County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 137,
+      "feb_2027_lodging_daily_usd": 137,
+      "mar_2027_lodging_daily_usd": 137,
+      "jan_2027_weekly_stipend_cap_usd": 1519,
+      "feb_2027_weekly_stipend_cap_usd": 1519,
+      "mar_2027_weekly_stipend_cap_usd": 1519
+    },
+    {
+      "destination": "Montrose",
+      "state": "CO",
+      "counties": [
+        "Montrose County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 143,
+      "feb_2027_lodging_daily_usd": 143,
+      "mar_2027_lodging_daily_usd": 143,
+      "jan_2027_weekly_stipend_cap_usd": 1519,
+      "feb_2027_weekly_stipend_cap_usd": 1519,
+      "mar_2027_weekly_stipend_cap_usd": 1519
+    },
+    {
+      "destination": "Andover",
+      "state": "MA",
+      "counties": [
+        "Essex County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 137,
+      "feb_2027_lodging_daily_usd": 137,
+      "mar_2027_lodging_daily_usd": 137,
+      "jan_2027_weekly_stipend_cap_usd": 1519,
+      "feb_2027_weekly_stipend_cap_usd": 1519,
+      "mar_2027_weekly_stipend_cap_usd": 1519
+    },
+    {
+      "destination": "Saratoga Springs / Schenectady",
+      "state": "NY",
+      "counties": [
+        "Schenectady County",
+        "Saratoga County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 137,
+      "feb_2027_lodging_daily_usd": 137,
+      "mar_2027_lodging_daily_usd": 137,
+      "jan_2027_weekly_stipend_cap_usd": 1519,
+      "feb_2027_weekly_stipend_cap_usd": 1519,
+      "mar_2027_weekly_stipend_cap_usd": 1519
+    },
+    {
+      "destination": "Clackamas",
+      "state": "OR",
+      "counties": [
+        "Clackamas County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 137,
+      "feb_2027_lodging_daily_usd": 137,
+      "mar_2027_lodging_daily_usd": 137,
+      "jan_2027_weekly_stipend_cap_usd": 1519,
+      "feb_2027_weekly_stipend_cap_usd": 1519,
+      "mar_2027_weekly_stipend_cap_usd": 1519
+    },
+    {
+      "destination": "Burlington",
+      "state": "VT",
+      "counties": [
+        "Chittenden County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 131,
+      "feb_2027_lodging_daily_usd": 131,
+      "mar_2027_lodging_daily_usd": 131,
+      "jan_2027_weekly_stipend_cap_usd": 1519,
+      "feb_2027_weekly_stipend_cap_usd": 1519,
+      "mar_2027_weekly_stipend_cap_usd": 1519
+    },
+    {
+      "destination": "Visalia",
+      "state": "CA",
+      "counties": [
+        "Tulare County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 136,
+      "feb_2027_lodging_daily_usd": 136,
+      "mar_2027_lodging_daily_usd": 136,
+      "jan_2027_weekly_stipend_cap_usd": 1512,
+      "feb_2027_weekly_stipend_cap_usd": 1512,
+      "mar_2027_weekly_stipend_cap_usd": 1512
+    },
+    {
+      "destination": "Kennebunk / Kittery / Sanford",
+      "state": "ME",
+      "counties": [
+        "York County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 130,
+      "feb_2027_lodging_daily_usd": 130,
+      "mar_2027_lodging_daily_usd": 130,
+      "jan_2027_weekly_stipend_cap_usd": 1512,
+      "feb_2027_weekly_stipend_cap_usd": 1512,
+      "mar_2027_weekly_stipend_cap_usd": 1512
+    },
+    {
+      "destination": "Raleigh",
+      "state": "NC",
+      "counties": [
+        "Wake County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 142,
+      "feb_2027_lodging_daily_usd": 142,
+      "mar_2027_lodging_daily_usd": 142,
+      "jan_2027_weekly_stipend_cap_usd": 1512,
+      "feb_2027_weekly_stipend_cap_usd": 1512,
+      "mar_2027_weekly_stipend_cap_usd": 1512
+    },
+    {
+      "destination": "Rochester",
+      "state": "NY",
+      "counties": [
+        "Monroe County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 136,
+      "feb_2027_lodging_daily_usd": 136,
+      "mar_2027_lodging_daily_usd": 136,
+      "jan_2027_weekly_stipend_cap_usd": 1512,
+      "feb_2027_weekly_stipend_cap_usd": 1512,
+      "mar_2027_weekly_stipend_cap_usd": 1512
+    },
+    {
+      "destination": "Syracuse / Oswego",
+      "state": "NY",
+      "counties": [
+        "Onondaga County",
+        "Oswego County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 136,
+      "feb_2027_lodging_daily_usd": 136,
+      "mar_2027_lodging_daily_usd": 136,
+      "jan_2027_weekly_stipend_cap_usd": 1512,
+      "feb_2027_weekly_stipend_cap_usd": 1512,
+      "mar_2027_weekly_stipend_cap_usd": 1512
+    },
+    {
+      "destination": "Eureka / Arcata / McKinleyville",
+      "state": "CA",
+      "counties": [
+        "Humboldt County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 130,
+      "feb_2027_lodging_daily_usd": 130,
+      "mar_2027_lodging_daily_usd": 130,
+      "jan_2027_weekly_stipend_cap_usd": 1512,
+      "feb_2027_weekly_stipend_cap_usd": 1512,
+      "mar_2027_weekly_stipend_cap_usd": 1512
+    },
+    {
+      "destination": "Birmingham",
+      "state": "AL",
+      "counties": [
+        "Jefferson County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 135,
+      "feb_2027_lodging_daily_usd": 135,
+      "mar_2027_lodging_daily_usd": 135,
+      "jan_2027_weekly_stipend_cap_usd": 1505,
+      "feb_2027_weekly_stipend_cap_usd": 1505,
+      "mar_2027_weekly_stipend_cap_usd": 1505
+    },
+    {
+      "destination": "Barstow / Ontario / Victorville",
+      "state": "CA",
+      "counties": [
+        "San Bernardino County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 129,
+      "feb_2027_lodging_daily_usd": 129,
+      "mar_2027_lodging_daily_usd": 129,
+      "jan_2027_weekly_stipend_cap_usd": 1505,
+      "feb_2027_weekly_stipend_cap_usd": 1505,
+      "mar_2027_weekly_stipend_cap_usd": 1505
+    },
+    {
+      "destination": "Colorado Springs",
+      "state": "CO",
+      "counties": [
+        "El Paso County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 128,
+      "feb_2027_lodging_daily_usd": 128,
+      "mar_2027_lodging_daily_usd": 128,
+      "jan_2027_weekly_stipend_cap_usd": 1498,
+      "feb_2027_weekly_stipend_cap_usd": 1498,
+      "mar_2027_weekly_stipend_cap_usd": 1498
+    },
+    {
+      "destination": "Traverse City",
+      "state": "MI",
+      "counties": [
+        "Grand Traverse County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 134,
+      "feb_2027_lodging_daily_usd": 134,
+      "mar_2027_lodging_daily_usd": 134,
+      "jan_2027_weekly_stipend_cap_usd": 1498,
+      "feb_2027_weekly_stipend_cap_usd": 1498,
+      "mar_2027_weekly_stipend_cap_usd": 1498
+    },
+    {
+      "destination": "Nyack / Palisades",
+      "state": "NY",
+      "counties": [
+        "Rockland County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 134,
+      "feb_2027_lodging_daily_usd": 134,
+      "mar_2027_lodging_daily_usd": 134,
+      "jan_2027_weekly_stipend_cap_usd": 1498,
+      "feb_2027_weekly_stipend_cap_usd": 1498,
+      "mar_2027_weekly_stipend_cap_usd": 1498
+    },
+    {
+      "destination": "Helena",
+      "state": "MT",
+      "counties": [
+        "Lewis & Clark County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 140,
+      "feb_2027_lodging_daily_usd": 140,
+      "mar_2027_lodging_daily_usd": 140,
+      "jan_2027_weekly_stipend_cap_usd": 1498,
+      "feb_2027_weekly_stipend_cap_usd": 1498,
+      "mar_2027_weekly_stipend_cap_usd": 1498
+    },
+    {
+      "destination": "Oxford",
+      "state": "MS",
+      "counties": [
+        "Lafayette County"
+      ],
+      "meals_daily_usd": 68,
+      "jan_2027_lodging_daily_usd": 146,
+      "feb_2027_lodging_daily_usd": 146,
+      "mar_2027_lodging_daily_usd": 146,
+      "jan_2027_weekly_stipend_cap_usd": 1498,
+      "feb_2027_weekly_stipend_cap_usd": 1498,
+      "mar_2027_weekly_stipend_cap_usd": 1498
+    },
+    {
+      "destination": "Houston",
+      "state": "TX",
+      "counties": [
+        "Harris County",
+        "Fort Bend County",
+        "Montgomery County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 133,
+      "feb_2027_lodging_daily_usd": 133,
+      "mar_2027_lodging_daily_usd": 133,
+      "jan_2027_weekly_stipend_cap_usd": 1491,
+      "feb_2027_weekly_stipend_cap_usd": 1491,
+      "mar_2027_weekly_stipend_cap_usd": 1491
+    },
+    {
+      "destination": "Plano",
+      "state": "TX",
+      "counties": [
+        "Collin County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 133,
+      "feb_2027_lodging_daily_usd": 133,
+      "mar_2027_lodging_daily_usd": 133,
+      "jan_2027_weekly_stipend_cap_usd": 1491,
+      "feb_2027_weekly_stipend_cap_usd": 1491,
+      "mar_2027_weekly_stipend_cap_usd": 1491
+    },
+    {
+      "destination": "New Haven",
+      "state": "CT",
+      "counties": [
+        "New Haven County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 132,
+      "feb_2027_lodging_daily_usd": 132,
+      "mar_2027_lodging_daily_usd": 132,
+      "jan_2027_weekly_stipend_cap_usd": 1484,
+      "feb_2027_weekly_stipend_cap_usd": 1484,
+      "mar_2027_weekly_stipend_cap_usd": 1484
+    },
+    {
+      "destination": "Louisville",
+      "state": "KY",
+      "counties": [
+        "Jefferson County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 132,
+      "feb_2027_lodging_daily_usd": 185,
+      "mar_2027_lodging_daily_usd": 185,
+      "jan_2027_weekly_stipend_cap_usd": 1484,
+      "feb_2027_weekly_stipend_cap_usd": 1855,
+      "mar_2027_weekly_stipend_cap_usd": 1855
+    },
+    {
+      "destination": "Midland",
+      "state": "MI",
+      "counties": [
+        "Midland County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 138,
+      "feb_2027_lodging_daily_usd": 138,
+      "mar_2027_lodging_daily_usd": 138,
+      "jan_2027_weekly_stipend_cap_usd": 1484,
+      "feb_2027_weekly_stipend_cap_usd": 1484,
+      "mar_2027_weekly_stipend_cap_usd": 1484
+    },
+    {
+      "destination": "Malvern / Frazer / Berwyn",
+      "state": "PA",
+      "counties": [
+        "Chester County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 132,
+      "feb_2027_lodging_daily_usd": 132,
+      "mar_2027_lodging_daily_usd": 132,
+      "jan_2027_weekly_stipend_cap_usd": 1484,
+      "feb_2027_weekly_stipend_cap_usd": 1484,
+      "mar_2027_weekly_stipend_cap_usd": 1484
+    },
+    {
+      "destination": "Hilton Head",
+      "state": "SC",
+      "counties": [
+        "Beaufort County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 132,
+      "feb_2027_lodging_daily_usd": 132,
+      "mar_2027_lodging_daily_usd": 132,
+      "jan_2027_weekly_stipend_cap_usd": 1484,
+      "feb_2027_weekly_stipend_cap_usd": 1484,
+      "mar_2027_weekly_stipend_cap_usd": 1484
+    },
+    {
+      "destination": "Spokane",
+      "state": "WA",
+      "counties": [
+        "Spokane County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 126,
+      "feb_2027_lodging_daily_usd": 126,
+      "mar_2027_lodging_daily_usd": 126,
+      "jan_2027_weekly_stipend_cap_usd": 1484,
+      "feb_2027_weekly_stipend_cap_usd": 1484,
+      "mar_2027_weekly_stipend_cap_usd": 1484
+    },
+    {
+      "destination": "Stockton",
+      "state": "CA",
+      "counties": [
+        "San Joaquin County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 137,
+      "feb_2027_lodging_daily_usd": 137,
+      "mar_2027_lodging_daily_usd": 137,
+      "jan_2027_weekly_stipend_cap_usd": 1477,
+      "feb_2027_weekly_stipend_cap_usd": 1477,
+      "mar_2027_weekly_stipend_cap_usd": 1477
+    },
+    {
+      "destination": "Conway",
+      "state": "NH",
+      "counties": [
+        "Carroll County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 131,
+      "feb_2027_lodging_daily_usd": 131,
+      "mar_2027_lodging_daily_usd": 131,
+      "jan_2027_weekly_stipend_cap_usd": 1477,
+      "feb_2027_weekly_stipend_cap_usd": 1477,
+      "mar_2027_weekly_stipend_cap_usd": 1477
+    },
+    {
+      "destination": "Annapolis",
+      "state": "MD",
+      "counties": [
+        "Anne Arundel County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 130,
+      "feb_2027_lodging_daily_usd": 130,
+      "mar_2027_lodging_daily_usd": 130,
+      "jan_2027_weekly_stipend_cap_usd": 1470,
+      "feb_2027_weekly_stipend_cap_usd": 1470,
+      "mar_2027_weekly_stipend_cap_usd": 1470
+    },
+    {
+      "destination": "Manchester",
+      "state": "NH",
+      "counties": [
+        "Hillsborough County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 136,
+      "feb_2027_lodging_daily_usd": 136,
+      "mar_2027_lodging_daily_usd": 136,
+      "jan_2027_weekly_stipend_cap_usd": 1470,
+      "feb_2027_weekly_stipend_cap_usd": 1470,
+      "mar_2027_weekly_stipend_cap_usd": 1470
+    },
+    {
+      "destination": "Midland / Odessa",
+      "state": "TX",
+      "counties": [
+        "Martin County",
+        "Midland County",
+        "Andrews County",
+        "Ector County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 136,
+      "feb_2027_lodging_daily_usd": 136,
+      "mar_2027_lodging_daily_usd": 136,
+      "jan_2027_weekly_stipend_cap_usd": 1470,
+      "feb_2027_weekly_stipend_cap_usd": 1470,
+      "mar_2027_weekly_stipend_cap_usd": 1470
+    },
+    {
+      "destination": "Petoskey",
+      "state": "MI",
+      "counties": [
+        "Emmet County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 123,
+      "feb_2027_lodging_daily_usd": 123,
+      "mar_2027_lodging_daily_usd": 123,
+      "jan_2027_weekly_stipend_cap_usd": 1463,
+      "feb_2027_weekly_stipend_cap_usd": 1463,
+      "mar_2027_weekly_stipend_cap_usd": 1463
+    },
+    {
+      "destination": "Missoula",
+      "state": "MT",
+      "counties": [
+        "Missoula County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 135,
+      "feb_2027_lodging_daily_usd": 135,
+      "mar_2027_lodging_daily_usd": 135,
+      "jan_2027_weekly_stipend_cap_usd": 1463,
+      "feb_2027_weekly_stipend_cap_usd": 1463,
+      "mar_2027_weekly_stipend_cap_usd": 1463
+    },
+    {
+      "destination": "Santa Fe",
+      "state": "NM",
+      "counties": [
+        "Santa Fe County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 129,
+      "feb_2027_lodging_daily_usd": 129,
+      "mar_2027_lodging_daily_usd": 175,
+      "jan_2027_weekly_stipend_cap_usd": 1463,
+      "feb_2027_weekly_stipend_cap_usd": 1463,
+      "mar_2027_weekly_stipend_cap_usd": 1785
+    },
+    {
+      "destination": "Troy",
+      "state": "NY",
+      "counties": [
+        "Rensselaer County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 129,
+      "feb_2027_lodging_daily_usd": 129,
+      "mar_2027_lodging_daily_usd": 129,
+      "jan_2027_weekly_stipend_cap_usd": 1463,
+      "feb_2027_weekly_stipend_cap_usd": 1463,
+      "mar_2027_weekly_stipend_cap_usd": 1463
+    },
+    {
+      "destination": "West Point",
+      "state": "NY",
+      "counties": [
+        "Orange County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 129,
+      "feb_2027_lodging_daily_usd": 129,
+      "mar_2027_lodging_daily_usd": 129,
+      "jan_2027_weekly_stipend_cap_usd": 1463,
+      "feb_2027_weekly_stipend_cap_usd": 1463,
+      "mar_2027_weekly_stipend_cap_usd": 1463
+    },
+    {
+      "destination": "Bend",
+      "state": "OR",
+      "counties": [
+        "Deschutes County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 123,
+      "feb_2027_lodging_daily_usd": 123,
+      "mar_2027_lodging_daily_usd": 123,
+      "jan_2027_weekly_stipend_cap_usd": 1463,
+      "feb_2027_weekly_stipend_cap_usd": 1463,
+      "mar_2027_weekly_stipend_cap_usd": 1463
+    },
+    {
+      "destination": "Chester / Radnor / Essington",
+      "state": "PA",
+      "counties": [
+        "Delaware County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 129,
+      "feb_2027_lodging_daily_usd": 129,
+      "mar_2027_lodging_daily_usd": 129,
+      "jan_2027_weekly_stipend_cap_usd": 1463,
+      "feb_2027_weekly_stipend_cap_usd": 1463,
+      "mar_2027_weekly_stipend_cap_usd": 1463
+    },
+    {
+      "destination": "Memphis",
+      "state": "TN",
+      "counties": [
+        "Shelby County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 135,
+      "feb_2027_lodging_daily_usd": 135,
+      "mar_2027_lodging_daily_usd": 135,
+      "jan_2027_weekly_stipend_cap_usd": 1463,
+      "feb_2027_weekly_stipend_cap_usd": 1463,
+      "mar_2027_weekly_stipend_cap_usd": 1463
+    },
+    {
+      "destination": "Montgomery",
+      "state": "PA",
+      "counties": [
+        "Montgomery County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 129,
+      "feb_2027_lodging_daily_usd": 129,
+      "mar_2027_lodging_daily_usd": 129,
+      "jan_2027_weekly_stipend_cap_usd": 1463,
+      "feb_2027_weekly_stipend_cap_usd": 1463,
+      "mar_2027_weekly_stipend_cap_usd": 1463
+    },
+    {
+      "destination": "Mackinac Island",
+      "state": "MI",
+      "counties": [
+        "Mackinac County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 122,
+      "feb_2027_lodging_daily_usd": 122,
+      "mar_2027_lodging_daily_usd": 122,
+      "jan_2027_weekly_stipend_cap_usd": 1456,
+      "feb_2027_weekly_stipend_cap_usd": 1456,
+      "mar_2027_weekly_stipend_cap_usd": 1456
+    },
+    {
+      "destination": "Omaha",
+      "state": "NE",
+      "counties": [
+        "Douglas County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 128,
+      "feb_2027_lodging_daily_usd": 128,
+      "mar_2027_lodging_daily_usd": 128,
+      "jan_2027_weekly_stipend_cap_usd": 1456,
+      "feb_2027_weekly_stipend_cap_usd": 1456,
+      "mar_2027_weekly_stipend_cap_usd": 1456
+    },
+    {
+      "destination": "Flemington",
+      "state": "NJ",
+      "counties": [
+        "Hunterdon County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 128,
+      "feb_2027_lodging_daily_usd": 128,
+      "mar_2027_lodging_daily_usd": 128,
+      "jan_2027_weekly_stipend_cap_usd": 1456,
+      "feb_2027_weekly_stipend_cap_usd": 1456,
+      "mar_2027_weekly_stipend_cap_usd": 1456
+    },
+    {
+      "destination": "Plymouth / Taunton / New Bedford",
+      "state": "MA",
+      "counties": [
+        "Plymouth County",
+        "Bristol County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 127,
+      "feb_2027_lodging_daily_usd": 127,
+      "mar_2027_lodging_daily_usd": 127,
+      "jan_2027_weekly_stipend_cap_usd": 1449,
+      "feb_2027_weekly_stipend_cap_usd": 1449,
+      "mar_2027_weekly_stipend_cap_usd": 1449
+    },
+    {
+      "destination": "Glens Falls",
+      "state": "NY",
+      "counties": [
+        "Warren County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 121,
+      "feb_2027_lodging_daily_usd": 121,
+      "mar_2027_lodging_daily_usd": 121,
+      "jan_2027_weekly_stipend_cap_usd": 1449,
+      "feb_2027_weekly_stipend_cap_usd": 1449,
+      "mar_2027_weekly_stipend_cap_usd": 1449
+    },
+    {
+      "destination": "Lafayette / West Lafayette",
+      "state": "IN",
+      "counties": [
+        "Tippecanoe County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 132,
+      "feb_2027_lodging_daily_usd": 132,
+      "mar_2027_lodging_daily_usd": 132,
+      "jan_2027_weekly_stipend_cap_usd": 1442,
+      "feb_2027_weekly_stipend_cap_usd": 1442,
+      "mar_2027_weekly_stipend_cap_usd": 1442
+    },
+    {
+      "destination": "State College",
+      "state": "PA",
+      "counties": [
+        "Centre County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 132,
+      "feb_2027_lodging_daily_usd": 132,
+      "mar_2027_lodging_daily_usd": 132,
+      "jan_2027_weekly_stipend_cap_usd": 1442,
+      "feb_2027_weekly_stipend_cap_usd": 1442,
+      "mar_2027_weekly_stipend_cap_usd": 1442
+    },
+    {
+      "destination": "Everett / Lynnwood",
+      "state": "WA",
+      "counties": [
+        "Snohomish County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 120,
+      "feb_2027_lodging_daily_usd": 120,
+      "mar_2027_lodging_daily_usd": 120,
+      "jan_2027_weekly_stipend_cap_usd": 1442,
+      "feb_2027_weekly_stipend_cap_usd": 1442,
+      "mar_2027_weekly_stipend_cap_usd": 1442
+    },
+    {
+      "destination": "Kalispell/Whitefish",
+      "state": "MT",
+      "counties": [
+        "Flathead County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 126,
+      "feb_2027_lodging_daily_usd": 126,
+      "mar_2027_lodging_daily_usd": 126,
+      "jan_2027_weekly_stipend_cap_usd": 1442,
+      "feb_2027_weekly_stipend_cap_usd": 1442,
+      "mar_2027_weekly_stipend_cap_usd": 1442
+    },
+    {
+      "destination": "Boulder / Broomfield",
+      "state": "CO",
+      "counties": [
+        "Broomfield County",
+        "Boulder County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 125,
+      "feb_2027_lodging_daily_usd": 125,
+      "mar_2027_lodging_daily_usd": 125,
+      "jan_2027_weekly_stipend_cap_usd": 1435,
+      "feb_2027_weekly_stipend_cap_usd": 1435,
+      "mar_2027_weekly_stipend_cap_usd": 1435
+    },
+    {
+      "destination": "Gulf Breeze",
+      "state": "FL",
+      "counties": [
+        "Santa Rosa County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 131,
+      "feb_2027_lodging_daily_usd": 131,
+      "mar_2027_lodging_daily_usd": 164,
+      "jan_2027_weekly_stipend_cap_usd": 1435,
+      "feb_2027_weekly_stipend_cap_usd": 1435,
+      "mar_2027_weekly_stipend_cap_usd": 1666
+    },
+    {
+      "destination": "Lexington",
+      "state": "KY",
+      "counties": [
+        "Fayette County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 125,
+      "feb_2027_lodging_daily_usd": 125,
+      "mar_2027_lodging_daily_usd": 125,
+      "jan_2027_weekly_stipend_cap_usd": 1435,
+      "feb_2027_weekly_stipend_cap_usd": 1435,
+      "mar_2027_weekly_stipend_cap_usd": 1435
+    },
+    {
+      "destination": "Springfield",
+      "state": "MA",
+      "counties": [
+        "Hampden County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 131,
+      "feb_2027_lodging_daily_usd": 131,
+      "mar_2027_lodging_daily_usd": 131,
+      "jan_2027_weekly_stipend_cap_usd": 1435,
+      "feb_2027_weekly_stipend_cap_usd": 1435,
+      "mar_2027_weekly_stipend_cap_usd": 1435
+    },
+    {
+      "destination": "Asheville",
+      "state": "NC",
+      "counties": [
+        "Buncombe County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 125,
+      "feb_2027_lodging_daily_usd": 125,
+      "mar_2027_lodging_daily_usd": 125,
+      "jan_2027_weekly_stipend_cap_usd": 1435,
+      "feb_2027_weekly_stipend_cap_usd": 1435,
+      "mar_2027_weekly_stipend_cap_usd": 1435
+    },
+    {
+      "destination": "Hamilton",
+      "state": "OH",
+      "counties": [
+        "Butler County",
+        "Warren County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 131,
+      "feb_2027_lodging_daily_usd": 131,
+      "mar_2027_lodging_daily_usd": 131,
+      "jan_2027_weekly_stipend_cap_usd": 1435,
+      "feb_2027_weekly_stipend_cap_usd": 1435,
+      "mar_2027_weekly_stipend_cap_usd": 1435
+    },
+    {
+      "destination": "Augusta",
+      "state": "GA",
+      "counties": [
+        "Richmond County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 131,
+      "feb_2027_lodging_daily_usd": 131,
+      "mar_2027_lodging_daily_usd": 131,
+      "jan_2027_weekly_stipend_cap_usd": 1435,
+      "feb_2027_weekly_stipend_cap_usd": 1435,
+      "mar_2027_weekly_stipend_cap_usd": 1435
+    },
+    {
+      "destination": "Marietta",
+      "state": "GA",
+      "counties": [
+        "Cobb County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 131,
+      "feb_2027_lodging_daily_usd": 131,
+      "mar_2027_lodging_daily_usd": 131,
+      "jan_2027_weekly_stipend_cap_usd": 1435,
+      "feb_2027_weekly_stipend_cap_usd": 1435,
+      "mar_2027_weekly_stipend_cap_usd": 1435
+    },
+    {
+      "destination": "Poughkeepsie",
+      "state": "NY",
+      "counties": [
+        "Dutchess County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 124,
+      "feb_2027_lodging_daily_usd": 124,
+      "mar_2027_lodging_daily_usd": 124,
+      "jan_2027_weekly_stipend_cap_usd": 1428,
+      "feb_2027_weekly_stipend_cap_usd": 1428,
+      "mar_2027_weekly_stipend_cap_usd": 1428
+    },
+    {
+      "destination": "Provo",
+      "state": "UT",
+      "counties": [
+        "Utah County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 130,
+      "feb_2027_lodging_daily_usd": 130,
+      "mar_2027_lodging_daily_usd": 130,
+      "jan_2027_weekly_stipend_cap_usd": 1428,
+      "feb_2027_weekly_stipend_cap_usd": 1428,
+      "mar_2027_weekly_stipend_cap_usd": 1428
+    },
+    {
+      "destination": "Oakbrook Terrace",
+      "state": "IL",
+      "counties": [
+        "DuPage County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 123,
+      "feb_2027_lodging_daily_usd": 123,
+      "mar_2027_lodging_daily_usd": 123,
+      "jan_2027_weekly_stipend_cap_usd": 1421,
+      "feb_2027_weekly_stipend_cap_usd": 1421,
+      "mar_2027_weekly_stipend_cap_usd": 1421
+    },
+    {
+      "destination": "Portsmouth",
+      "state": "NH",
+      "counties": [
+        "Rockingham County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 129,
+      "feb_2027_lodging_daily_usd": 129,
+      "mar_2027_lodging_daily_usd": 129,
+      "jan_2027_weekly_stipend_cap_usd": 1421,
+      "feb_2027_weekly_stipend_cap_usd": 1421,
+      "mar_2027_weekly_stipend_cap_usd": 1421
+    },
+    {
+      "destination": "Edison / Piscataway",
+      "state": "NJ",
+      "counties": [
+        "Middlesex County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 123,
+      "feb_2027_lodging_daily_usd": 123,
+      "mar_2027_lodging_daily_usd": 123,
+      "jan_2027_weekly_stipend_cap_usd": 1421,
+      "feb_2027_weekly_stipend_cap_usd": 1421,
+      "mar_2027_weekly_stipend_cap_usd": 1421
+    },
+    {
+      "destination": "Harrisburg",
+      "state": "PA",
+      "counties": [
+        "Dauphin County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 129,
+      "feb_2027_lodging_daily_usd": 129,
+      "mar_2027_lodging_daily_usd": 129,
+      "jan_2027_weekly_stipend_cap_usd": 1421,
+      "feb_2027_weekly_stipend_cap_usd": 1421,
+      "mar_2027_weekly_stipend_cap_usd": 1421
+    },
+    {
+      "destination": "Knoxville",
+      "state": "TN",
+      "counties": [
+        "Knox County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 129,
+      "feb_2027_lodging_daily_usd": 129,
+      "mar_2027_lodging_daily_usd": 129,
+      "jan_2027_weekly_stipend_cap_usd": 1421,
+      "feb_2027_weekly_stipend_cap_usd": 1421,
+      "mar_2027_weekly_stipend_cap_usd": 1421
+    },
+    {
+      "destination": "Virginia Beach",
+      "state": "VA",
+      "counties": [
+        "Virginia Beach County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 129,
+      "feb_2027_lodging_daily_usd": 129,
+      "mar_2027_lodging_daily_usd": 129,
+      "jan_2027_weekly_stipend_cap_usd": 1421,
+      "feb_2027_weekly_stipend_cap_usd": 1421,
+      "mar_2027_weekly_stipend_cap_usd": 1421
+    },
+    {
+      "destination": "Durango",
+      "state": "CO",
+      "counties": [
+        "La Plata County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 122,
+      "feb_2027_lodging_daily_usd": 122,
+      "mar_2027_lodging_daily_usd": 122,
+      "jan_2027_weekly_stipend_cap_usd": 1414,
+      "feb_2027_weekly_stipend_cap_usd": 1414,
+      "mar_2027_weekly_stipend_cap_usd": 1414
+    },
+    {
+      "destination": "Des Moines",
+      "state": "IA",
+      "counties": [
+        "Polk County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 122,
+      "feb_2027_lodging_daily_usd": 122,
+      "mar_2027_lodging_daily_usd": 122,
+      "jan_2027_weekly_stipend_cap_usd": 1414,
+      "feb_2027_weekly_stipend_cap_usd": 1414,
+      "mar_2027_weekly_stipend_cap_usd": 1414
+    },
+    {
+      "destination": "Columbia",
+      "state": "MD",
+      "counties": [
+        "Howard County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 116,
+      "feb_2027_lodging_daily_usd": 116,
+      "mar_2027_lodging_daily_usd": 116,
+      "jan_2027_weekly_stipend_cap_usd": 1414,
+      "feb_2027_weekly_stipend_cap_usd": 1414,
+      "mar_2027_weekly_stipend_cap_usd": 1414
+    },
+    {
+      "destination": "Cody",
+      "state": "WY",
+      "counties": [
+        "Park County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 128,
+      "feb_2027_lodging_daily_usd": 128,
+      "mar_2027_lodging_daily_usd": 128,
+      "jan_2027_weekly_stipend_cap_usd": 1414,
+      "feb_2027_weekly_stipend_cap_usd": 1414,
+      "mar_2027_weekly_stipend_cap_usd": 1414
+    },
+    {
+      "destination": "Taos",
+      "state": "NM",
+      "counties": [
+        "Taos County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 128,
+      "feb_2027_lodging_daily_usd": 128,
+      "mar_2027_lodging_daily_usd": 128,
+      "jan_2027_weekly_stipend_cap_usd": 1414,
+      "feb_2027_weekly_stipend_cap_usd": 1414,
+      "mar_2027_weekly_stipend_cap_usd": 1414
+    },
+    {
+      "destination": "Wilmington",
+      "state": "DE",
+      "counties": [
+        "New Castle County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 127,
+      "feb_2027_lodging_daily_usd": 127,
+      "mar_2027_lodging_daily_usd": 127,
+      "jan_2027_weekly_stipend_cap_usd": 1407,
+      "feb_2027_weekly_stipend_cap_usd": 1407,
+      "mar_2027_weekly_stipend_cap_usd": 1407
+    },
+    {
+      "destination": "Pensacola",
+      "state": "FL",
+      "counties": [
+        "Escambia County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 127,
+      "feb_2027_lodging_daily_usd": 127,
+      "mar_2027_lodging_daily_usd": 154,
+      "jan_2027_weekly_stipend_cap_usd": 1407,
+      "feb_2027_weekly_stipend_cap_usd": 1407,
+      "mar_2027_weekly_stipend_cap_usd": 1596
+    },
+    {
+      "destination": "Punta Gorda",
+      "state": "FL",
+      "counties": [
+        "Charlotte County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 127,
+      "feb_2027_lodging_daily_usd": 202,
+      "mar_2027_lodging_daily_usd": 202,
+      "jan_2027_weekly_stipend_cap_usd": 1407,
+      "feb_2027_weekly_stipend_cap_usd": 1932,
+      "mar_2027_weekly_stipend_cap_usd": 1932
+    },
+    {
+      "destination": "Starkville",
+      "state": "MS",
+      "counties": [
+        "Oktibbeha County"
+      ],
+      "meals_daily_usd": 68,
+      "jan_2027_lodging_daily_usd": 133,
+      "feb_2027_lodging_daily_usd": 133,
+      "mar_2027_lodging_daily_usd": 133,
+      "jan_2027_weekly_stipend_cap_usd": 1407,
+      "feb_2027_weekly_stipend_cap_usd": 1407,
+      "mar_2027_weekly_stipend_cap_usd": 1407
+    },
+    {
+      "destination": "Concord",
+      "state": "NH",
+      "counties": [
+        "Merrimack County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 127,
+      "feb_2027_lodging_daily_usd": 127,
+      "mar_2027_lodging_daily_usd": 127,
+      "jan_2027_weekly_stipend_cap_usd": 1407,
+      "feb_2027_weekly_stipend_cap_usd": 1407,
+      "mar_2027_weekly_stipend_cap_usd": 1407
+    },
+    {
+      "destination": "Durham",
+      "state": "NH",
+      "counties": [
+        "Strafford County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 127,
+      "feb_2027_lodging_daily_usd": 127,
+      "mar_2027_lodging_daily_usd": 127,
+      "jan_2027_weekly_stipend_cap_usd": 1407,
+      "feb_2027_weekly_stipend_cap_usd": 1407,
+      "mar_2027_weekly_stipend_cap_usd": 1407
+    },
+    {
+      "destination": "Binghamton",
+      "state": "NY",
+      "counties": [
+        "Broome County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 127,
+      "feb_2027_lodging_daily_usd": 127,
+      "mar_2027_lodging_daily_usd": 127,
+      "jan_2027_weekly_stipend_cap_usd": 1407,
+      "feb_2027_weekly_stipend_cap_usd": 1407,
+      "mar_2027_weekly_stipend_cap_usd": 1407
+    },
+    {
+      "destination": "Oklahoma City",
+      "state": "OK",
+      "counties": [
+        "Oklahoma County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 121,
+      "feb_2027_lodging_daily_usd": 121,
+      "mar_2027_lodging_daily_usd": 121,
+      "jan_2027_weekly_stipend_cap_usd": 1407,
+      "feb_2027_weekly_stipend_cap_usd": 1407,
+      "mar_2027_weekly_stipend_cap_usd": 1407
+    },
+    {
+      "destination": "Bucks",
+      "state": "PA",
+      "counties": [
+        "Bucks County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 121,
+      "feb_2027_lodging_daily_usd": 121,
+      "mar_2027_lodging_daily_usd": 121,
+      "jan_2027_weekly_stipend_cap_usd": 1407,
+      "feb_2027_weekly_stipend_cap_usd": 1407,
+      "mar_2027_weekly_stipend_cap_usd": 1407
+    },
+    {
+      "destination": "Loudoun",
+      "state": "VA",
+      "counties": [
+        "Loudoun County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 121,
+      "feb_2027_lodging_daily_usd": 121,
+      "mar_2027_lodging_daily_usd": 121,
+      "jan_2027_weekly_stipend_cap_usd": 1407,
+      "feb_2027_weekly_stipend_cap_usd": 1407,
+      "mar_2027_weekly_stipend_cap_usd": 1407
+    },
+    {
+      "destination": "Centreville",
+      "state": "MD",
+      "counties": [
+        "Queen Annes County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 127,
+      "feb_2027_lodging_daily_usd": 127,
+      "mar_2027_lodging_daily_usd": 127,
+      "jan_2027_weekly_stipend_cap_usd": 1407,
+      "feb_2027_weekly_stipend_cap_usd": 1407,
+      "mar_2027_weekly_stipend_cap_usd": 1407
+    },
+    {
+      "destination": "Big Spring",
+      "state": "TX",
+      "counties": [
+        "Howard County"
+      ],
+      "meals_daily_usd": 68,
+      "jan_2027_lodging_daily_usd": 133,
+      "feb_2027_lodging_daily_usd": 133,
+      "mar_2027_lodging_daily_usd": 133,
+      "jan_2027_weekly_stipend_cap_usd": 1407,
+      "feb_2027_weekly_stipend_cap_usd": 1407,
+      "mar_2027_weekly_stipend_cap_usd": 1407
+    },
+    {
+      "destination": "Fort Collins / Loveland",
+      "state": "CO",
+      "counties": [
+        "Larimer County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 120,
+      "feb_2027_lodging_daily_usd": 120,
+      "mar_2027_lodging_daily_usd": 120,
+      "jan_2027_weekly_stipend_cap_usd": 1400,
+      "feb_2027_weekly_stipend_cap_usd": 1400,
+      "mar_2027_weekly_stipend_cap_usd": 1400
+    },
+    {
+      "destination": "Lewes",
+      "state": "DE",
+      "counties": [
+        "Sussex County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 126,
+      "feb_2027_lodging_daily_usd": 126,
+      "mar_2027_lodging_daily_usd": 126,
+      "jan_2027_weekly_stipend_cap_usd": 1400,
+      "feb_2027_weekly_stipend_cap_usd": 1400,
+      "mar_2027_weekly_stipend_cap_usd": 1400
+    },
+    {
+      "destination": "Grand Rapids",
+      "state": "MI",
+      "counties": [
+        "Kent County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 120,
+      "feb_2027_lodging_daily_usd": 120,
+      "mar_2027_lodging_daily_usd": 120,
+      "jan_2027_weekly_stipend_cap_usd": 1400,
+      "feb_2027_weekly_stipend_cap_usd": 1400,
+      "mar_2027_weekly_stipend_cap_usd": 1400
+    },
+    {
+      "destination": "Pontiac / Auburn Hills",
+      "state": "MI",
+      "counties": [
+        "Oakland County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 120,
+      "feb_2027_lodging_daily_usd": 120,
+      "mar_2027_lodging_daily_usd": 120,
+      "jan_2027_weekly_stipend_cap_usd": 1400,
+      "feb_2027_weekly_stipend_cap_usd": 1400,
+      "mar_2027_weekly_stipend_cap_usd": 1400
+    },
+    {
+      "destination": "Wallops Island",
+      "state": "VA",
+      "counties": [
+        "Accomack County"
+      ],
+      "meals_daily_usd": 68,
+      "jan_2027_lodging_daily_usd": 132,
+      "feb_2027_lodging_daily_usd": 132,
+      "mar_2027_lodging_daily_usd": 132,
+      "jan_2027_weekly_stipend_cap_usd": 1400,
+      "feb_2027_weekly_stipend_cap_usd": 1400,
+      "mar_2027_weekly_stipend_cap_usd": 1400
+    },
+    {
+      "destination": "Southaven",
+      "state": "MS",
+      "counties": [
+        "DeSoto County"
+      ],
+      "meals_daily_usd": 68,
+      "jan_2027_lodging_daily_usd": 132,
+      "feb_2027_lodging_daily_usd": 132,
+      "mar_2027_lodging_daily_usd": 132,
+      "jan_2027_weekly_stipend_cap_usd": 1400,
+      "feb_2027_weekly_stipend_cap_usd": 1400,
+      "mar_2027_weekly_stipend_cap_usd": 1400
+    },
+    {
+      "destination": "Mobile",
+      "state": "AL",
+      "counties": [
+        "Mobile County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 126,
+      "feb_2027_lodging_daily_usd": 126,
+      "mar_2027_lodging_daily_usd": 126,
+      "jan_2027_weekly_stipend_cap_usd": 1400,
+      "feb_2027_weekly_stipend_cap_usd": 1400,
+      "mar_2027_weekly_stipend_cap_usd": 1400
+    },
+    {
+      "destination": "Fort Walton Beach / De Funiak Springs",
+      "state": "FL",
+      "counties": [
+        "Walton County",
+        "Okaloosa County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 113,
+      "feb_2027_lodging_daily_usd": 113,
+      "mar_2027_lodging_daily_usd": 190,
+      "jan_2027_weekly_stipend_cap_usd": 1393,
+      "feb_2027_weekly_stipend_cap_usd": 1393,
+      "mar_2027_weekly_stipend_cap_usd": 1932
+    },
+    {
+      "destination": "Portland",
+      "state": "ME",
+      "counties": [
+        "Cumberland County",
+        "Sagadahoc County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 119,
+      "feb_2027_lodging_daily_usd": 119,
+      "mar_2027_lodging_daily_usd": 119,
+      "jan_2027_weekly_stipend_cap_usd": 1393,
+      "feb_2027_weekly_stipend_cap_usd": 1393,
+      "mar_2027_weekly_stipend_cap_usd": 1393
+    },
+    {
+      "destination": "Lancaster",
+      "state": "PA",
+      "counties": [
+        "Lancaster County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 125,
+      "feb_2027_lodging_daily_usd": 125,
+      "mar_2027_lodging_daily_usd": 125,
+      "jan_2027_weekly_stipend_cap_usd": 1393,
+      "feb_2027_weekly_stipend_cap_usd": 1393,
+      "mar_2027_weekly_stipend_cap_usd": 1393
+    },
+    {
+      "destination": "Roanoke",
+      "state": "VA",
+      "counties": [
+        "Roanoke City"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 125,
+      "feb_2027_lodging_daily_usd": 125,
+      "mar_2027_lodging_daily_usd": 125,
+      "jan_2027_weekly_stipend_cap_usd": 1393,
+      "feb_2027_weekly_stipend_cap_usd": 1393,
+      "mar_2027_weekly_stipend_cap_usd": 1393
+    },
+    {
+      "destination": "Moab",
+      "state": "UT",
+      "counties": [
+        "Grand County"
+      ],
+      "meals_daily_usd": 86,
+      "jan_2027_lodging_daily_usd": 113,
+      "feb_2027_lodging_daily_usd": 113,
+      "mar_2027_lodging_daily_usd": 212,
+      "jan_2027_weekly_stipend_cap_usd": 1393,
+      "feb_2027_weekly_stipend_cap_usd": 1393,
+      "mar_2027_weekly_stipend_cap_usd": 2086
+    },
+    {
+      "destination": "Pecos",
+      "state": "TX",
+      "counties": [
+        "Reeves County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 125,
+      "feb_2027_lodging_daily_usd": 125,
+      "mar_2027_lodging_daily_usd": 125,
+      "jan_2027_weekly_stipend_cap_usd": 1393,
+      "feb_2027_weekly_stipend_cap_usd": 1393,
+      "mar_2027_weekly_stipend_cap_usd": 1393
+    },
+    {
+      "destination": "Durham",
+      "state": "NC",
+      "counties": [
+        "Durham County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 124,
+      "feb_2027_lodging_daily_usd": 124,
+      "mar_2027_lodging_daily_usd": 124,
+      "jan_2027_weekly_stipend_cap_usd": 1386,
+      "feb_2027_weekly_stipend_cap_usd": 1386,
+      "mar_2027_weekly_stipend_cap_usd": 1386
+    },
+    {
+      "destination": "Atlantic Beach / Morehead City",
+      "state": "NC",
+      "counties": [
+        "Carteret County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 123,
+      "feb_2027_lodging_daily_usd": 123,
+      "mar_2027_lodging_daily_usd": 123,
+      "jan_2027_weekly_stipend_cap_usd": 1379,
+      "feb_2027_weekly_stipend_cap_usd": 1379,
+      "mar_2027_weekly_stipend_cap_usd": 1379
+    },
+    {
+      "destination": "South Padre Island",
+      "state": "TX",
+      "counties": [
+        "Cameron County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 123,
+      "feb_2027_lodging_daily_usd": 123,
+      "mar_2027_lodging_daily_usd": 140,
+      "jan_2027_weekly_stipend_cap_usd": 1379,
+      "feb_2027_weekly_stipend_cap_usd": 1379,
+      "mar_2027_weekly_stipend_cap_usd": 1498
+    },
+    {
+      "destination": "Fayetteville",
+      "state": "NC",
+      "counties": [
+        "Cumberland County"
+      ],
+      "meals_daily_usd": 68,
+      "jan_2027_lodging_daily_usd": 129,
+      "feb_2027_lodging_daily_usd": 129,
+      "mar_2027_lodging_daily_usd": 129,
+      "jan_2027_weekly_stipend_cap_usd": 1379,
+      "feb_2027_weekly_stipend_cap_usd": 1379,
+      "mar_2027_weekly_stipend_cap_usd": 1379
+    },
+    {
+      "destination": "Dallas",
+      "state": "IA",
+      "counties": [
+        "Dallas County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 117,
+      "feb_2027_lodging_daily_usd": 117,
+      "mar_2027_lodging_daily_usd": 117,
+      "jan_2027_weekly_stipend_cap_usd": 1379,
+      "feb_2027_weekly_stipend_cap_usd": 1379,
+      "mar_2027_weekly_stipend_cap_usd": 1379
+    },
+    {
+      "destination": "Reading",
+      "state": "PA",
+      "counties": [
+        "Berks County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 122,
+      "feb_2027_lodging_daily_usd": 122,
+      "mar_2027_lodging_daily_usd": 122,
+      "jan_2027_weekly_stipend_cap_usd": 1372,
+      "feb_2027_weekly_stipend_cap_usd": 1372,
+      "mar_2027_weekly_stipend_cap_usd": 1372
+    },
+    {
+      "destination": "Charles Town",
+      "state": "WV",
+      "counties": [
+        "Jefferson County"
+      ],
+      "meals_daily_usd": 68,
+      "jan_2027_lodging_daily_usd": 128,
+      "feb_2027_lodging_daily_usd": 128,
+      "mar_2027_lodging_daily_usd": 128,
+      "jan_2027_weekly_stipend_cap_usd": 1372,
+      "feb_2027_weekly_stipend_cap_usd": 1372,
+      "mar_2027_weekly_stipend_cap_usd": 1372
+    },
+    {
+      "destination": "Panama City",
+      "state": "FL",
+      "counties": [
+        "Bay County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 115,
+      "feb_2027_lodging_daily_usd": 115,
+      "mar_2027_lodging_daily_usd": 149,
+      "jan_2027_weekly_stipend_cap_usd": 1365,
+      "feb_2027_weekly_stipend_cap_usd": 1365,
+      "mar_2027_weekly_stipend_cap_usd": 1603
+    },
+    {
+      "destination": "Bloomington",
+      "state": "IN",
+      "counties": [
+        "Monroe County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 121,
+      "feb_2027_lodging_daily_usd": 121,
+      "mar_2027_lodging_daily_usd": 121,
+      "jan_2027_weekly_stipend_cap_usd": 1365,
+      "feb_2027_weekly_stipend_cap_usd": 1365,
+      "mar_2027_weekly_stipend_cap_usd": 1365
+    },
+    {
+      "destination": "Ocean City",
+      "state": "MD",
+      "counties": [
+        "Worcester County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 115,
+      "feb_2027_lodging_daily_usd": 115,
+      "mar_2027_lodging_daily_usd": 115,
+      "jan_2027_weekly_stipend_cap_usd": 1365,
+      "feb_2027_weekly_stipend_cap_usd": 1365,
+      "mar_2027_weekly_stipend_cap_usd": 1365
+    },
+    {
+      "destination": "Cherry Hill / Moorestown",
+      "state": "NJ",
+      "counties": [
+        "Camden County",
+        "Burlington County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 115,
+      "feb_2027_lodging_daily_usd": 115,
+      "mar_2027_lodging_daily_usd": 115,
+      "jan_2027_weekly_stipend_cap_usd": 1365,
+      "feb_2027_weekly_stipend_cap_usd": 1365,
+      "mar_2027_weekly_stipend_cap_usd": 1365
+    },
+    {
+      "destination": "Sandusky",
+      "state": "OH",
+      "counties": [
+        "Erie County"
+      ],
+      "meals_daily_usd": 68,
+      "jan_2027_lodging_daily_usd": 127,
+      "feb_2027_lodging_daily_usd": 127,
+      "mar_2027_lodging_daily_usd": 127,
+      "jan_2027_weekly_stipend_cap_usd": 1365,
+      "feb_2027_weekly_stipend_cap_usd": 1365,
+      "mar_2027_weekly_stipend_cap_usd": 1365
+    },
+    {
+      "destination": "Kill Devil Hills",
+      "state": "NC",
+      "counties": [
+        "Dare County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 120,
+      "feb_2027_lodging_daily_usd": 120,
+      "mar_2027_lodging_daily_usd": 120,
+      "jan_2027_weekly_stipend_cap_usd": 1358,
+      "feb_2027_weekly_stipend_cap_usd": 1358,
+      "mar_2027_weekly_stipend_cap_usd": 1358
+    },
+    {
+      "destination": "Dayton / Fairborn",
+      "state": "OH",
+      "counties": [
+        "Greene County",
+        "Montgomery County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 120,
+      "feb_2027_lodging_daily_usd": 120,
+      "mar_2027_lodging_daily_usd": 120,
+      "jan_2027_weekly_stipend_cap_usd": 1358,
+      "feb_2027_weekly_stipend_cap_usd": 1358,
+      "mar_2027_weekly_stipend_cap_usd": 1358
+    },
+    {
+      "destination": "Chattanooga",
+      "state": "TN",
+      "counties": [
+        "Hamilton County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 120,
+      "feb_2027_lodging_daily_usd": 120,
+      "mar_2027_lodging_daily_usd": 120,
+      "jan_2027_weekly_stipend_cap_usd": 1358,
+      "feb_2027_weekly_stipend_cap_usd": 1358,
+      "mar_2027_weekly_stipend_cap_usd": 1358
+    },
+    {
+      "destination": "Blacksburg",
+      "state": "VA",
+      "counties": [
+        "Montgomery County"
+      ],
+      "meals_daily_usd": 68,
+      "jan_2027_lodging_daily_usd": 126,
+      "feb_2027_lodging_daily_usd": 126,
+      "mar_2027_lodging_daily_usd": 126,
+      "jan_2027_weekly_stipend_cap_usd": 1358,
+      "feb_2027_weekly_stipend_cap_usd": 1358,
+      "mar_2027_weekly_stipend_cap_usd": 1358
+    },
+    {
+      "destination": "Grand Canyon / Flagstaff",
+      "state": "AZ",
+      "counties": [
+        "Yavapai County",
+        "Coconino County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 113,
+      "feb_2027_lodging_daily_usd": 113,
+      "mar_2027_lodging_daily_usd": 152,
+      "jan_2027_weekly_stipend_cap_usd": 1351,
+      "feb_2027_weekly_stipend_cap_usd": 1351,
+      "mar_2027_weekly_stipend_cap_usd": 1624
+    },
+    {
+      "destination": "Niagara Falls",
+      "state": "NY",
+      "counties": [
+        "Niagara County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 113,
+      "feb_2027_lodging_daily_usd": 113,
+      "mar_2027_lodging_daily_usd": 113,
+      "jan_2027_weekly_stipend_cap_usd": 1351,
+      "feb_2027_weekly_stipend_cap_usd": 1351,
+      "mar_2027_weekly_stipend_cap_usd": 1351
+    },
+    {
+      "destination": "Deadwood / Spearfish",
+      "state": "SD",
+      "counties": [
+        "Lawrence County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 113,
+      "feb_2027_lodging_daily_usd": 113,
+      "mar_2027_lodging_daily_usd": 113,
+      "jan_2027_weekly_stipend_cap_usd": 1351,
+      "feb_2027_weekly_stipend_cap_usd": 1351,
+      "mar_2027_weekly_stipend_cap_usd": 1351
+    },
+    {
+      "destination": "Williamsburg / York",
+      "state": "VA",
+      "counties": [
+        "James City",
+        "York County",
+        "Williamsburg County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 113,
+      "feb_2027_lodging_daily_usd": 113,
+      "mar_2027_lodging_daily_usd": 135,
+      "jan_2027_weekly_stipend_cap_usd": 1351,
+      "feb_2027_weekly_stipend_cap_usd": 1351,
+      "mar_2027_weekly_stipend_cap_usd": 1505
+    },
+    {
+      "destination": "Madison",
+      "state": "WI",
+      "counties": [
+        "Dane County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 113,
+      "feb_2027_lodging_daily_usd": 113,
+      "mar_2027_lodging_daily_usd": 113,
+      "jan_2027_weekly_stipend_cap_usd": 1351,
+      "feb_2027_weekly_stipend_cap_usd": 1351,
+      "mar_2027_weekly_stipend_cap_usd": 1351
+    },
+    {
+      "destination": "Sturgeon Bay",
+      "state": "WI",
+      "counties": [
+        "Door County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 113,
+      "feb_2027_lodging_daily_usd": 113,
+      "mar_2027_lodging_daily_usd": 113,
+      "jan_2027_weekly_stipend_cap_usd": 1351,
+      "feb_2027_weekly_stipend_cap_usd": 1351,
+      "mar_2027_weekly_stipend_cap_usd": 1351
+    },
+    {
+      "destination": "Bolingbrook / Romeoville / Lemont",
+      "state": "IL",
+      "counties": [
+        "Will County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 119,
+      "feb_2027_lodging_daily_usd": 119,
+      "mar_2027_lodging_daily_usd": 119,
+      "jan_2027_weekly_stipend_cap_usd": 1351,
+      "feb_2027_weekly_stipend_cap_usd": 1351,
+      "mar_2027_weekly_stipend_cap_usd": 1351
+    },
+    {
+      "destination": "Douglas",
+      "state": "CO",
+      "counties": [
+        "Douglas County"
+      ],
+      "meals_daily_usd": 80,
+      "jan_2027_lodging_daily_usd": 113,
+      "feb_2027_lodging_daily_usd": 113,
+      "mar_2027_lodging_daily_usd": 113,
+      "jan_2027_weekly_stipend_cap_usd": 1351,
+      "feb_2027_weekly_stipend_cap_usd": 1351,
+      "mar_2027_weekly_stipend_cap_usd": 1351
+    },
+    {
+      "destination": "Holland",
+      "state": "MI",
+      "counties": [
+        "Ottawa County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 118,
+      "feb_2027_lodging_daily_usd": 118,
+      "mar_2027_lodging_daily_usd": 118,
+      "jan_2027_weekly_stipend_cap_usd": 1344,
+      "feb_2027_weekly_stipend_cap_usd": 1344,
+      "mar_2027_weekly_stipend_cap_usd": 1344
+    },
+    {
+      "destination": "Lynchburg",
+      "state": "VA",
+      "counties": [
+        "Campbell County",
+        "Lynchburg City"
+      ],
+      "meals_daily_usd": 68,
+      "jan_2027_lodging_daily_usd": 124,
+      "feb_2027_lodging_daily_usd": 124,
+      "mar_2027_lodging_daily_usd": 124,
+      "jan_2027_weekly_stipend_cap_usd": 1344,
+      "feb_2027_weekly_stipend_cap_usd": 1344,
+      "mar_2027_weekly_stipend_cap_usd": 1344
+    },
+    {
+      "destination": "Aberdeen / Bel Air / Belcamp",
+      "state": "MD",
+      "counties": [
+        "Harford County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 117,
+      "feb_2027_lodging_daily_usd": 117,
+      "mar_2027_lodging_daily_usd": 117,
+      "jan_2027_weekly_stipend_cap_usd": 1337,
+      "feb_2027_weekly_stipend_cap_usd": 1337,
+      "mar_2027_weekly_stipend_cap_usd": 1337
+    },
+    {
+      "destination": "Greensboro",
+      "state": "NC",
+      "counties": [
+        "Guilford County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 116,
+      "feb_2027_lodging_daily_usd": 116,
+      "mar_2027_lodging_daily_usd": 116,
+      "jan_2027_weekly_stipend_cap_usd": 1330,
+      "feb_2027_weekly_stipend_cap_usd": 1330,
+      "mar_2027_weekly_stipend_cap_usd": 1330
+    },
+    {
+      "destination": "Galveston",
+      "state": "TX",
+      "counties": [
+        "Galveston County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 116,
+      "feb_2027_lodging_daily_usd": 116,
+      "mar_2027_lodging_daily_usd": 116,
+      "jan_2027_weekly_stipend_cap_usd": 1330,
+      "feb_2027_weekly_stipend_cap_usd": 1330,
+      "mar_2027_weekly_stipend_cap_usd": 1330
+    },
+    {
+      "destination": "Columbia",
+      "state": "SC",
+      "counties": [
+        "Richland County",
+        "Lexington County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 115,
+      "feb_2027_lodging_daily_usd": 115,
+      "mar_2027_lodging_daily_usd": 115,
+      "jan_2027_weekly_stipend_cap_usd": 1323,
+      "feb_2027_weekly_stipend_cap_usd": 1323,
+      "mar_2027_weekly_stipend_cap_usd": 1323
+    },
+    {
+      "destination": "Gettysburg",
+      "state": "PA",
+      "counties": [
+        "Adams County"
+      ],
+      "meals_daily_usd": 68,
+      "jan_2027_lodging_daily_usd": 120,
+      "feb_2027_lodging_daily_usd": 120,
+      "mar_2027_lodging_daily_usd": 120,
+      "jan_2027_weekly_stipend_cap_usd": 1316,
+      "feb_2027_weekly_stipend_cap_usd": 1316,
+      "mar_2027_weekly_stipend_cap_usd": 1316
+    },
+    {
+      "destination": "Cortez",
+      "state": "CO",
+      "counties": [
+        "Montezuma County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 113,
+      "feb_2027_lodging_daily_usd": 113,
+      "mar_2027_lodging_daily_usd": 113,
+      "jan_2027_weekly_stipend_cap_usd": 1309,
+      "feb_2027_weekly_stipend_cap_usd": 1309,
+      "mar_2027_weekly_stipend_cap_usd": 1309
+    },
+    {
+      "destination": "Boone",
+      "state": "KY",
+      "counties": [
+        "Boone County"
+      ],
+      "meals_daily_usd": 68,
+      "jan_2027_lodging_daily_usd": 119,
+      "feb_2027_lodging_daily_usd": 119,
+      "mar_2027_lodging_daily_usd": 119,
+      "jan_2027_weekly_stipend_cap_usd": 1309,
+      "feb_2027_weekly_stipend_cap_usd": 1309,
+      "mar_2027_weekly_stipend_cap_usd": 1309
+    },
+    {
+      "destination": "Wilmington",
+      "state": "NC",
+      "counties": [
+        "New Hanover County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 113,
+      "feb_2027_lodging_daily_usd": 113,
+      "mar_2027_lodging_daily_usd": 145,
+      "jan_2027_weekly_stipend_cap_usd": 1309,
+      "feb_2027_weekly_stipend_cap_usd": 1309,
+      "mar_2027_weekly_stipend_cap_usd": 1533
+    },
+    {
+      "destination": "Myrtle Beach",
+      "state": "SC",
+      "counties": [
+        "Horry County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 113,
+      "feb_2027_lodging_daily_usd": 113,
+      "mar_2027_lodging_daily_usd": 147,
+      "jan_2027_weekly_stipend_cap_usd": 1309,
+      "feb_2027_weekly_stipend_cap_usd": 1309,
+      "mar_2027_weekly_stipend_cap_usd": 1547
+    },
+    {
+      "destination": "Hot Springs",
+      "state": "SD",
+      "counties": [
+        "Custer County",
+        "Fall River County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 113,
+      "feb_2027_lodging_daily_usd": 113,
+      "mar_2027_lodging_daily_usd": 113,
+      "jan_2027_weekly_stipend_cap_usd": 1309,
+      "feb_2027_weekly_stipend_cap_usd": 1309,
+      "mar_2027_weekly_stipend_cap_usd": 1309
+    },
+    {
+      "destination": "Rapid City",
+      "state": "SD",
+      "counties": [
+        "Pennington County"
+      ],
+      "meals_daily_usd": 74,
+      "jan_2027_lodging_daily_usd": 113,
+      "feb_2027_lodging_daily_usd": 113,
+      "mar_2027_lodging_daily_usd": 113,
+      "jan_2027_weekly_stipend_cap_usd": 1309,
+      "feb_2027_weekly_stipend_cap_usd": 1309,
+      "mar_2027_weekly_stipend_cap_usd": 1309
+    },
+    {
+      "destination": "Alexandria / Leesville / Natchitoches",
+      "state": "LA",
+      "counties": [
+        "Jeff n Davis Parish",
+        "Vernon Parish",
+        "Allen Parish",
+        "Natchitoches Parish",
+        "Rapides Parish"
+      ],
+      "meals_daily_usd": 68,
+      "jan_2027_lodging_daily_usd": 118,
+      "feb_2027_lodging_daily_usd": 118,
+      "mar_2027_lodging_daily_usd": 118,
+      "jan_2027_weekly_stipend_cap_usd": 1302,
+      "feb_2027_weekly_stipend_cap_usd": 1302,
+      "mar_2027_weekly_stipend_cap_usd": 1302
+    },
+    {
+      "destination": "Charleston",
+      "state": "WV",
+      "counties": [
+        "Kanawha County"
+      ],
+      "meals_daily_usd": 68,
+      "jan_2027_lodging_daily_usd": 117,
+      "feb_2027_lodging_daily_usd": 117,
+      "mar_2027_lodging_daily_usd": 117,
+      "jan_2027_weekly_stipend_cap_usd": 1295,
+      "feb_2027_weekly_stipend_cap_usd": 1295,
+      "mar_2027_weekly_stipend_cap_usd": 1295
+    },
+    {
+      "destination": "Hot Springs",
+      "state": "AR",
+      "counties": [
+        "Garland County"
+      ],
+      "meals_daily_usd": 68,
+      "jan_2027_lodging_daily_usd": 115,
+      "feb_2027_lodging_daily_usd": 115,
+      "mar_2027_lodging_daily_usd": 115,
+      "jan_2027_weekly_stipend_cap_usd": 1281,
+      "feb_2027_weekly_stipend_cap_usd": 1281,
+      "mar_2027_weekly_stipend_cap_usd": 1281
+    },
+    {
+      "destination": "Muskegon",
+      "state": "MI",
+      "counties": [
+        "Muskegon County"
+      ],
+      "meals_daily_usd": 68,
+      "jan_2027_lodging_daily_usd": 113,
+      "feb_2027_lodging_daily_usd": 113,
+      "mar_2027_lodging_daily_usd": 113,
+      "jan_2027_weekly_stipend_cap_usd": 1267,
+      "feb_2027_weekly_stipend_cap_usd": 1267,
+      "mar_2027_weekly_stipend_cap_usd": 1267
+    },
+    {
+      "destination": "South Haven",
+      "state": "MI",
+      "counties": [
+        "Van Buren County"
+      ],
+      "meals_daily_usd": 68,
+      "jan_2027_lodging_daily_usd": 113,
+      "feb_2027_lodging_daily_usd": 113,
+      "mar_2027_lodging_daily_usd": 113,
+      "jan_2027_weekly_stipend_cap_usd": 1267,
+      "feb_2027_weekly_stipend_cap_usd": 1267,
+      "mar_2027_weekly_stipend_cap_usd": 1267
+    }
+  ]
+}
