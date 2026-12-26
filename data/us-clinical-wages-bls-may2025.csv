@@ -1,0 +1,571 @@
+soc,occupation,state,employment,hourly_p25_usd,hourly_median_usd,hourly_p75_usd,annual_median_usd,location_quotient
+29-1141,"Registered Nurse (RN)",AK,7510,46.97,52.64,62.07,109480,1.06
+29-1141,"Registered Nurse (RN)",AL,54340,30.53,37.06,40.09,77080,1.18
+29-1141,"Registered Nurse (RN)",AR,29400,32.04,37.95,43.4,78940,1.04
+29-1141,"Registered Nurse (RN)",AZ,73150,39.33,47.84,52.2,99500,1.04
+29-1141,"Registered Nurse (RN)",CA,338940,58.87,67.44,83.25,140270,0.86
+29-1141,"Registered Nurse (RN)",CO,54490,40.67,48.2,52.37,100260,0.87
+29-1141,"Registered Nurse (RN)",CT,40110,41.4,49.39,58.58,102740,1.09
+29-1141,"Registered Nurse (RN)",DC,11440,41.28,49.3,61.44,102540,0.75
+29-1141,"Registered Nurse (RN)",DE,14290,41.3,47.85,53.71,99520,1.36
+29-1141,"Registered Nurse (RN)",FL,229940,37.82,40.48,48.64,84190,1.07
+29-1141,"Registered Nurse (RN)",GA,100950,38.02,44.98,51.12,93550,0.95
+29-1141,"Registered Nurse (RN)",HI,12940,48.65,65.54,69.3,136320,0.95
+29-1141,"Registered Nurse (RN)",IA,34420,32.83,37.8,41.32,78630,1.02
+29-1141,"Registered Nurse (RN)",ID,16880,38.9,44.45,49.19,92460,0.91
+29-1141,"Registered Nurse (RN)",IL,138910,38.47,46.15,50.94,95990,1.05
+29-1141,"Registered Nurse (RN)",IN,68980,37.86,40.14,48.28,83500,0.99
+29-1141,"Registered Nurse (RN)",KS,33800,35.24,38.14,45.53,79320,1.08
+29-1141,"Registered Nurse (RN)",KY,50300,36.38,38.96,46.73,81040,1.16
+29-1141,"Registered Nurse (RN)",LA,48970,33.19,38.57,45,80230,1.16
+29-1141,"Registered Nurse (RN)",MA,88200,42.05,50.27,65.44,104550,1.12
+29-1141,"Registered Nurse (RN)",MD,52910,40.26,47.98,51.61,99790,0.88
+29-1141,"Registered Nurse (RN)",ME,16540,38.41,41.82,48.78,86990,1.19
+29-1141,"Registered Nurse (RN)",MI,104950,39.46,45.34,49.74,94300,1.1
+29-1141,"Registered Nurse (RN)",MN,70110,42.76,48.8,55.17,101510,1.09
+29-1141,"Registered Nurse (RN)",MO,76310,36.56,39.32,47.39,81780,1.2
+29-1141,"Registered Nurse (RN)",MS,29060,31.22,37.06,40.62,77090,1.15
+29-1141,"Registered Nurse (RN)",MT,10950,38.56,41,48.46,85280,0.99
+29-1141,"Registered Nurse (RN)",NC,111120,37.87,40.56,49.06,84350,1.03
+29-1141,"Registered Nurse (RN)",ND,11340,33.47,38.81,44.75,80730,1.21
+29-1141,"Registered Nurse (RN)",NE,24720,38.09,40.74,47.9,84730,1.11
+29-1141,"Registered Nurse (RN)",NH,15390,39.85,47.93,52.12,99700,1.04
+29-1141,"Registered Nurse (RN)",NJ,92680,47.94,51.2,61.41,106500,0.99
+29-1141,"Registered Nurse (RN)",NM,17980,38.92,45.36,49.4,94340,0.95
+29-1141,"Registered Nurse (RN)",NV,27070,41.76,49.84,57.82,103670,0.8
+29-1141,"Registered Nurse (RN)",NY,205810,45.6,52.62,62.34,109440,0.98
+29-1141,"Registered Nurse (RN)",OH,143730,38.08,39.67,47.61,82510,1.19
+29-1141,"Registered Nurse (RN)",OK,38270,37.19,39.87,47.55,82920,1.03
+29-1141,"Registered Nurse (RN)",OR,39730,51.55,62.02,64.63,129010,0.93
+29-1141,"Registered Nurse (RN)",PA,146520,38.75,46.36,50.35,96430,1.11
+29-1141,"Registered Nurse (RN)",PR,21270,18.35,19.17,23.72,39880,1.04
+29-1141,"Registered Nurse (RN)",RI,10090,39.35,48.39,51.49,100640,0.93
+29-1141,"Registered Nurse (RN)",SC,49750,37.17,39.6,46.75,82360,0.99
+29-1141,"Registered Nurse (RN)",SD,14710,31.29,37.53,40.52,78060,1.48
+29-1141,"Registered Nurse (RN)",TN,72200,36.28,39.18,45.79,81500,1.01
+29-1141,"Registered Nurse (RN)",TX,271380,38.06,46.14,50.53,95970,0.89
+29-1141,"Registered Nurse (RN)",UT,27420,38.49,40.67,50.54,84600,0.73
+29-1141,"Registered Nurse (RN)",VA,77490,38.51,45,49.53,93600,0.87
+29-1141,"Registered Nurse (RN)",VT,7410,39.53,46.86,50.58,97460,1.12
+29-1141,"Registered Nurse (RN)",WA,69260,49.57,59.71,64.54,124200,0.9
+29-1141,"Registered Nurse (RN)",WI,68060,39.39,45.93,49.33,95530,1.06
+29-1141,"Registered Nurse (RN)",WV,23430,32.77,38.52,47.97,80130,1.54
+29-1141,"Registered Nurse (RN)",WY,5330,37.45,40.27,48.61,83760,0.87
+29-1171,"Nurse Practitioner (NP)",AK,710,60.62,74.6,82.69,155170,1.04
+29-1171,"Nurse Practitioner (NP)",AL,5640,47.1,50.84,59.6,105750,1.29
+29-1171,"Nurse Practitioner (NP)",AR,3970,50.7,60.41,66.13,125660,1.47
+29-1171,"Nurse Practitioner (NP)",AZ,7220,61,64.63,76.82,134420,1.07
+29-1171,"Nurse Practitioner (NP)",CA,25120,70.18,81.02,100.65,168520,0.66
+29-1171,"Nurse Practitioner (NP)",CO,4270,56.93,63.91,72.59,132930,0.72
+29-1171,"Nurse Practitioner (NP)",CT,3750,60.03,66.57,77.26,138470,1.06
+29-1171,"Nurse Practitioner (NP)",DC,680,60.33,65.33,77.38,135880,0.47
+29-1171,"Nurse Practitioner (NP)",DE,1430,53.86,63,73.58,131040,1.42
+29-1171,"Nurse Practitioner (NP)",FL,21790,54.03,62.26,66.16,129510,1.06
+29-1171,"Nurse Practitioner (NP)",GA,10460,53.06,62.22,67.9,129430,1.03
+29-1171,"Nurse Practitioner (NP)",HI,550,59.87,65.18,79.72,135570,0.43
+29-1171,"Nurse Practitioner (NP)",IA,3240,59,62.58,68.24,130160,1
+29-1171,"Nurse Practitioner (NP)",ID,1750,59.58,63.72,72.88,132540,0.98
+29-1171,"Nurse Practitioner (NP)",IL,9270,54.48,62.83,68.27,130680,0.73
+29-1171,"Nurse Practitioner (NP)",IN,7450,53.52,61.94,65.38,128830,1.12
+29-1171,"Nurse Practitioner (NP)",KS,3780,52.14,60.89,64.39,126650,1.27
+29-1171,"Nurse Practitioner (NP)",KY,4770,51.08,59.07,63.81,122870,1.15
+29-1171,"Nurse Practitioner (NP)",LA,5380,52.81,60.38,65.2,125600,1.34
+29-1171,"Nurse Practitioner (NP)",MA,8070,63.68,68.48,80.82,142440,1.07
+29-1171,"Nurse Practitioner (NP)",MD,6710,57.53,63.03,70.74,131110,1.17
+29-1171,"Nurse Practitioner (NP)",ME,1650,58.09,62.62,68,130260,1.24
+29-1171,"Nurse Practitioner (NP)",MI,8290,56.72,63.2,67.72,131450,0.91
+29-1171,"Nurse Practitioner (NP)",MN,7780,53.72,64.07,74.64,133260,1.27
+29-1171,"Nurse Practitioner (NP)",MO,7710,57.65,62.47,69.54,129930,1.26
+29-1171,"Nurse Practitioner (NP)",MS,4690,51.28,59.96,64.43,124730,1.94
+29-1171,"Nurse Practitioner (NP)",MT,1260,59.26,65.97,73.01,137210,1.18
+29-1171,"Nurse Practitioner (NP)",NC,9800,54.94,62.01,68.36,128990,0.96
+29-1171,"Nurse Practitioner (NP)",ND,1290,51.58,62.53,65.2,130070,1.44
+29-1171,"Nurse Practitioner (NP)",NE,2340,56.94,63.52,67.74,132130,1.1
+29-1171,"Nurse Practitioner (NP)",NH,1770,60.11,66.13,74.82,137550,1.24
+29-1171,"Nurse Practitioner (NP)",NJ,9950,65.74,76.59,81.99,159310,1.12
+29-1171,"Nurse Practitioner (NP)",NM,1770,59.97,66.11,77.38,137520,0.98
+29-1171,"Nurse Practitioner (NP)",NV,1930,52.96,67.63,77.77,140670,0.6
+29-1171,"Nurse Practitioner (NP)",NY,22890,63.7,73.8,81.87,153510,1.14
+29-1171,"Nurse Practitioner (NP)",OH,15400,51.29,60.03,64.79,124870,1.34
+29-1171,"Nurse Practitioner (NP)",OK,3620,58.91,64.13,73.24,133390,1.02
+29-1171,"Nurse Practitioner (NP)",OR,2820,64.83,74.85,81.11,155680,0.69
+29-1171,"Nurse Practitioner (NP)",PA,10670,53.35,62.57,68.62,130140,0.85
+29-1171,"Nurse Practitioner (NP)",RI,1180,63.13,65.37,78.58,135970,1.13
+29-1171,"Nurse Practitioner (NP)",SC,5670,51.89,59.28,63.57,123290,1.18
+29-1171,"Nurse Practitioner (NP)",SD,1020,52.01,61.94,65.47,128840,1.07
+29-1171,"Nurse Practitioner (NP)",TN,12150,49.35,56.54,62.66,117590,1.78
+29-1171,"Nurse Practitioner (NP)",TX,25970,54.73,63.31,70.99,131670,0.89
+29-1171,"Nurse Practitioner (NP)",UT,2740,58.05,62.94,72.57,130920,0.76
+29-1171,"Nurse Practitioner (NP)",VA,7110,52.49,61.45,67.07,127810,0.83
+29-1171,"Nurse Practitioner (NP)",VT,700,61.22,64.78,75.48,134740,1.11
+29-1171,"Nurse Practitioner (NP)",WA,6700,62.34,75.05,81.49,156100,0.91
+29-1171,"Nurse Practitioner (NP)",WI,5160,59.33,63.45,71.14,131980,0.84
+29-1171,"Nurse Practitioner (NP)",WV,2550,52.17,61.21,64.05,127320,1.75
+29-1171,"Nurse Practitioner (NP)",WY,440,55.97,63.56,68.95,132200,0.75
+29-1071,"Physician Assistant (PA-C)",AK,700,60.83,72.45,81.7,150700,2.07
+29-1071,"Physician Assistant (PA-C)",AL,930,47.46,50.46,59.05,104960,0.42
+29-1071,"Physician Assistant (PA-C)",AR,850,49.91,56.94,64.07,118430,0.62
+29-1071,"Physician Assistant (PA-C)",AZ,3750,59.61,64.73,75.24,134650,1.11
+29-1071,"Physician Assistant (PA-C)",CA,13600,65.73,79.64,99.52,165650,0.72
+29-1071,"Physician Assistant (PA-C)",CO,3270,59.66,64.68,75.19,134540,1.09
+29-1071,"Physician Assistant (PA-C)",CT,3570,62.2,67.24,79.4,139860,2.02
+29-1071,"Physician Assistant (PA-C)",DC,470,61.54,64.97,79.76,135140,0.64
+29-1071,"Physician Assistant (PA-C)",DE,860,61.93,67,75.42,139350,1.69
+29-1071,"Physician Assistant (PA-C)",FL,9310,53.54,62.32,75.44,129620,0.9
+29-1071,"Physician Assistant (PA-C)",GA,5610,29.92,55.48,68.14,115390,1.1
+29-1071,"Physician Assistant (PA-C)",HI,530,60.95,78.87,81.76,164050,0.81
+29-1071,"Physician Assistant (PA-C)",IA,1200,57.72,64.79,76.9,134770,0.74
+29-1071,"Physician Assistant (PA-C)",ID,1320,60.97,64.32,70.3,133790,1.48
+29-1071,"Physician Assistant (PA-C)",IL,3790,59.03,63.44,70,131950,0.6
+29-1071,"Physician Assistant (PA-C)",IN,2110,59.24,63.49,79.92,132050,0.63
+29-1071,"Physician Assistant (PA-C)",KS,890,51.5,60.41,66.05,125640,0.59
+29-1071,"Physician Assistant (PA-C)",KY,1360,49.25,58.06,65.43,120760,0.65
+29-1071,"Physician Assistant (PA-C)",LA,1360,56.31,61.96,69.28,128870,0.68
+29-1071,"Physician Assistant (PA-C)",MA,4470,61.55,68.47,81.72,142410,1.18
+29-1071,"Physician Assistant (PA-C)",MD,2950,60.16,66.13,76.96,137560,1.02
+29-1071,"Physician Assistant (PA-C)",ME,1030,58.34,63.06,67.61,131170,1.54
+29-1071,"Physician Assistant (PA-C)",MI,6310,57.69,63.23,68.77,131510,1.37
+29-1071,"Physician Assistant (PA-C)",MN,3660,63.33,67.88,78.7,141190,1.19
+29-1071,"Physician Assistant (PA-C)",MO,2300,58.5,64.96,78.45,135130,0.75
+29-1071,"Physician Assistant (PA-C)",MS,320,39.7,50.92,63.79,105920,0.26
+29-1071,"Physician Assistant (PA-C)",MT,600,62.38,68.02,75.17,141470,1.13
+29-1071,"Physician Assistant (PA-C)",NC,7490,53.04,62.19,67.32,129360,1.45
+29-1071,"Physician Assistant (PA-C)",ND,510,51.46,64.16,74.52,133450,1.15
+29-1071,"Physician Assistant (PA-C)",NE,1330,54.24,63.96,70.57,133040,1.24
+29-1071,"Physician Assistant (PA-C)",NH,1060,64.45,72.58,82.11,150960,1.49
+29-1071,"Physician Assistant (PA-C)",NJ,4790,64.76,79.66,92.48,165690,1.07
+29-1071,"Physician Assistant (PA-C)",NM,700,51.08,67.27,73.83,139920,0.78
+29-1071,"Physician Assistant (PA-C)",NV,1090,56.39,64.74,78.63,134660,0.67
+29-1071,"Physician Assistant (PA-C)",NY,19140,64.65,77.35,84,160880,1.9
+29-1071,"Physician Assistant (PA-C)",OH,4900,52.78,63.51,72.12,132090,0.85
+29-1071,"Physician Assistant (PA-C)",OK,1770,62.14,65.65,77.67,136550,0.99
+29-1071,"Physician Assistant (PA-C)",OR,2250,64.61,74.89,81.51,155780,1.09
+29-1071,"Physician Assistant (PA-C)",PA,9020,51.57,61.09,65.97,127070,1.43
+29-1071,"Physician Assistant (PA-C)",RI,810,62.35,67.27,80.63,139930,1.56
+29-1071,"Physician Assistant (PA-C)",SC,2250,50.75,58.89,64.47,122490,0.94
+29-1071,"Physician Assistant (PA-C)",SD,680,54.12,64.04,68.43,133200,1.43
+29-1071,"Physician Assistant (PA-C)",TN,2240,49.37,56.85,63.7,118240,0.65
+29-1071,"Physician Assistant (PA-C)",TX,10110,59,64.69,75,134550,0.69
+29-1071,"Physician Assistant (PA-C)",UT,1610,59.41,64.78,73.31,134740,0.89
+29-1071,"Physician Assistant (PA-C)",VA,4340,57.97,65.36,78.26,135940,1.01
+29-1071,"Physician Assistant (PA-C)",VT,410,63.17,72.35,79.83,150490,1.3
+29-1071,"Physician Assistant (PA-C)",WA,3540,66.37,79.02,85.54,164360,0.96
+29-1071,"Physician Assistant (PA-C)",WI,3580,60.41,64.4,75.39,133950,1.17
+29-1071,"Physician Assistant (PA-C)",WV,1080,52.38,61.83,71.23,128610,1.47
+29-1071,"Physician Assistant (PA-C)",WY,330,57.69,65.42,76.23,136080,1.12
+29-1123,"Physical Therapist (PT)",AK,680,48.8,55.43,62.38,115280,1.22
+29-1123,"Physical Therapist (PT)",AL,3040,39.35,46.77,55.39,97290,0.84
+29-1123,"Physical Therapist (PT)",AR,2680,39.07,47.6,53.59,99010,1.2
+29-1123,"Physical Therapist (PT)",AZ,5170,43.13,49.62,58.22,103220,0.93
+29-1123,"Physical Therapist (PT)",CA,26580,48.46,59.71,67.91,124190,0.85
+29-1123,"Physical Therapist (PT)",CO,5630,40.06,49.05,57.2,102030,1.14
+29-1123,"Physical Therapist (PT)",CT,4060,46.42,50.17,54.5,104360,1.39
+29-1123,"Physical Therapist (PT)",DC,610,46.12,48.87,61.9,101640,0.5
+29-1123,"Physical Therapist (PT)",DE,1260,44.7,49.06,59.88,102050,1.51
+29-1123,"Physical Therapist (PT)",FL,16290,40.22,48.58,51.69,101040,0.95
+29-1123,"Physical Therapist (PT)",GA,6780,40.28,49.38,57.99,102700,0.81
+29-1123,"Physical Therapist (PT)",HI,950,45,48.9,56.69,101700,0.88
+29-1123,"Physical Therapist (PT)",IA,2530,37.89,46.9,51,97560,0.95
+29-1123,"Physical Therapist (PT)",ID,1030,40.78,47.6,50.31,99000,0.7
+29-1123,"Physical Therapist (PT)",IL,9800,46.13,50.6,59.1,105250,0.93
+29-1123,"Physical Therapist (PT)",IN,6130,39.69,48.83,55.19,101560,1.11
+29-1123,"Physical Therapist (PT)",KS,2660,37.83,47.25,51.82,98290,1.07
+29-1123,"Physical Therapist (PT)",KY,3390,38.94,48.42,55.2,100710,0.98
+29-1123,"Physical Therapist (PT)",LA,3280,37.38,47.37,52.72,98530,0.99
+29-1123,"Physical Therapist (PT)",MA,6850,45.55,49.9,58.51,103790,1.09
+29-1123,"Physical Therapist (PT)",MD,3940,46.58,51.39,60.31,106890,0.83
+29-1123,"Physical Therapist (PT)",ME,1860,40.94,47.94,50.48,99720,1.69
+29-1123,"Physical Therapist (PT)",MI,8630,41.4,48.51,52.29,100900,1.14
+29-1123,"Physical Therapist (PT)",MN,5180,45.59,49.04,51.52,102010,1.02
+29-1123,"Physical Therapist (PT)",MO,4900,38.9,47.75,52.83,99310,0.97
+29-1123,"Physical Therapist (PT)",MS,1980,40,48.07,51.51,99990,0.99
+29-1123,"Physical Therapist (PT)",MT,1180,39.06,43.97,49.75,91450,1.35
+29-1123,"Physical Therapist (PT)",NC,7350,40.42,48.03,53.04,99910,0.86
+29-1123,"Physical Therapist (PT)",ND,830,38.02,41.02,49.58,85330,1.12
+29-1123,"Physical Therapist (PT)",NE,2140,38.72,46.68,51.68,97090,1.22
+29-1123,"Physical Therapist (PT)",NH,1960,40.04,48.01,51.56,99850,1.67
+29-1123,"Physical Therapist (PT)",NJ,9750,46.5,53.91,62.39,112140,1.32
+29-1123,"Physical Therapist (PT)",NM,1330,43,51.38,61.59,106880,0.89
+29-1123,"Physical Therapist (PT)",NV,2030,47.16,53.48,64.63,111250,0.76
+29-1123,"Physical Therapist (PT)",NY,20940,39.17,48.39,58.3,100660,1.26
+29-1123,"Physical Therapist (PT)",OH,10280,40.67,49.54,54.45,103050,1.08
+29-1123,"Physical Therapist (PT)",OK,2560,37.83,47.4,53.28,98590,0.87
+29-1123,"Physical Therapist (PT)",OR,3210,43.45,49.77,60.83,103510,0.95
+29-1123,"Physical Therapist (PT)",PA,11710,39.58,48.74,56.08,101380,1.12
+29-1123,"Physical Therapist (PT)",PR,570,23.82,28.97,32.09,60250,0.36
+29-1123,"Physical Therapist (PT)",RI,1020,42.36,47.79,54.73,99400,1.18
+29-1123,"Physical Therapist (PT)",SC,3930,39.35,48.72,53.78,101330,0.99
+29-1123,"Physical Therapist (PT)",SD,1060,39.61,44.55,49.82,92660,1.35
+29-1123,"Physical Therapist (PT)",TN,4800,38.91,48.15,53.43,100140,0.85
+29-1123,"Physical Therapist (PT)",TX,21870,42.61,50.87,61.2,105810,0.9
+29-1123,"Physical Therapist (PT)",UT,2300,38.88,48.02,52.63,99880,0.77
+29-1123,"Physical Therapist (PT)",VA,7630,40.44,48.78,57.05,101450,1.08
+29-1123,"Physical Therapist (PT)",VT,760,38.98,47.1,49.91,97970,1.45
+29-1123,"Physical Therapist (PT)",WA,5370,44.46,50.94,62.21,105950,0.88
+29-1123,"Physical Therapist (PT)",WI,5580,42.46,48.96,54.84,101840,1.1
+29-1123,"Physical Therapist (PT)",WV,1310,37.43,46.44,52.6,96600,1.08
+29-1123,"Physical Therapist (PT)",WY,560,39.87,48.27,56.25,100400,1.15
+29-1122,"Occupational Therapist (OT)",AK,410,48.3,49.85,59.69,103680,1.2
+29-1122,"Occupational Therapist (OT)",AL,1500,39.67,45.21,51.76,94050,0.68
+29-1122,"Occupational Therapist (OT)",AR,2160,39.33,51.14,61.65,106360,1.59
+29-1122,"Occupational Therapist (OT)",AZ,2680,41.34,49.84,59.09,103660,0.79
+29-1122,"Occupational Therapist (OT)",CA,13810,49.98,59.86,65.57,124510,0.73
+29-1122,"Occupational Therapist (OT)",CO,3390,45.29,51.31,61.66,106720,1.13
+29-1122,"Occupational Therapist (OT)",CT,3150,40.81,49.25,53.68,102440,1.77
+29-1122,"Occupational Therapist (OT)",DC,540,46.54,52.49,60.16,109170,0.74
+29-1122,"Occupational Therapist (OT)",DE,490,43.68,49.1,58.24,102130,0.96
+29-1122,"Occupational Therapist (OT)",FL,10650,39.11,47.77,50.4,99360,1.03
+29-1122,"Occupational Therapist (OT)",GA,3650,39.58,50.01,57,104010,0.72
+29-1122,"Occupational Therapist (OT)",HI,390,41.3,49.46,54,102870,0.6
+29-1122,"Occupational Therapist (OT)",IA,1290,36.45,43.22,49.57,89910,0.79
+29-1122,"Occupational Therapist (OT)",ID,840,41.05,47,52.27,97760,0.93
+29-1122,"Occupational Therapist (OT)",IL,7710,39.46,47.93,52.78,99700,1.21
+29-1122,"Occupational Therapist (OT)",IN,3830,39.4,46.65,50.33,97020,1.14
+29-1122,"Occupational Therapist (OT)",KS,1560,39.42,47.68,51.75,99170,1.04
+29-1122,"Occupational Therapist (OT)",KY,2190,38.52,46.95,50.59,97650,1.05
+29-1122,"Occupational Therapist (OT)",LA,2060,34.78,47.35,51.87,98490,1.02
+29-1122,"Occupational Therapist (OT)",MA,6510,40.37,48.53,52.97,100930,1.71
+29-1122,"Occupational Therapist (OT)",MD,2390,42.14,51.43,59.47,106980,0.83
+29-1122,"Occupational Therapist (OT)",ME,1120,37.39,40.53,47.6,84310,1.68
+29-1122,"Occupational Therapist (OT)",MI,5120,38.17,43.23,48.11,89910,1.11
+29-1122,"Occupational Therapist (OT)",MN,3670,39.19,44.74,48.15,93050,1.19
+29-1122,"Occupational Therapist (OT)",MO,3400,39.05,46.77,51.05,97290,1.11
+29-1122,"Occupational Therapist (OT)",MS,1340,38.19,45.64,50.22,94930,1.1
+29-1122,"Occupational Therapist (OT)",MT,420,38.39,42.79,49.1,88990,0.79
+29-1122,"Occupational Therapist (OT)",NC,4490,37.26,44.68,50.4,92940,0.87
+29-1122,"Occupational Therapist (OT)",ND,570,37.12,40,47.73,83200,1.26
+29-1122,"Occupational Therapist (OT)",NE,1500,38.63,45.07,49.31,93740,1.4
+29-1122,"Occupational Therapist (OT)",NH,1240,37.88,40.34,49.16,83900,1.74
+29-1122,"Occupational Therapist (OT)",NJ,6290,44.12,49.72,61.72,103410,1.41
+29-1122,"Occupational Therapist (OT)",NM,1030,40.28,47.68,58.15,99170,1.14
+29-1122,"Occupational Therapist (OT)",NV,1080,48.32,53.13,61.52,110520,0.67
+29-1122,"Occupational Therapist (OT)",NY,11690,37.01,46.34,55,96390,1.15
+29-1122,"Occupational Therapist (OT)",OH,6760,39.35,47.78,51.87,99390,1.17
+29-1122,"Occupational Therapist (OT)",OK,1180,42.38,50.14,58.23,104300,0.66
+29-1122,"Occupational Therapist (OT)",OR,1170,47.98,54,61.32,112310,0.57
+29-1122,"Occupational Therapist (OT)",PA,6560,39.37,47.33,54,98440,1.04
+29-1122,"Occupational Therapist (OT)",PR,170,22.59,24.93,29.98,51850,0.18
+29-1122,"Occupational Therapist (OT)",RI,770,40.73,48.1,51.52,100040,1.47
+29-1122,"Occupational Therapist (OT)",SC,1840,39.42,48.62,52.75,101130,0.76
+29-1122,"Occupational Therapist (OT)",SD,490,38.81,40.89,48.05,85050,1.02
+29-1122,"Occupational Therapist (OT)",TN,2490,39.3,46.97,51.56,97700,0.73
+29-1122,"Occupational Therapist (OT)",TX,13400,41.26,51.03,61.46,106140,0.91
+29-1122,"Occupational Therapist (OT)",UT,1030,41.05,46.71,50.02,97150,0.57
+29-1122,"Occupational Therapist (OT)",VA,4150,40.26,48.42,57.09,100710,0.97
+29-1122,"Occupational Therapist (OT)",VT,320,38.68,44.87,49.28,93340,1.02
+29-1122,"Occupational Therapist (OT)",WA,3340,45.99,51.77,61.25,107670,0.9
+29-1122,"Occupational Therapist (OT)",WI,3710,37.71,44.42,49.15,92390,1.21
+29-1122,"Occupational Therapist (OT)",WV,700,36.01,46.25,51.75,96190,0.96
+29-1122,"Occupational Therapist (OT)",WY,350,37.3,41.43,49.69,86170,1.2
+29-1127,"Speech-Language Pathologist (SLP)",AK,340,40.53,49.36,52.26,102670,0.89
+29-1127,"Speech-Language Pathologist (SLP)",AL,2060,30.65,35.41,42.78,73660,0.83
+29-1127,"Speech-Language Pathologist (SLP)",AR,2430,31.28,40.18,53.91,83580,1.58
+29-1127,"Speech-Language Pathologist (SLP)",AZ,3390,38.95,47.02,55,97800,0.89
+29-1127,"Speech-Language Pathologist (SLP)",CA,16930,47.56,57.2,64.94,118970,0.79
+29-1127,"Speech-Language Pathologist (SLP)",CO,4420,45.48,53.25,65.81,110750,1.3
+29-1127,"Speech-Language Pathologist (SLP)",CT,2390,38.92,48.13,55,100110,1.19
+29-1127,"Speech-Language Pathologist (SLP)",DC,390,46.24,52.59,62.8,109380,0.47
+29-1127,"Speech-Language Pathologist (SLP)",DE,690,41.93,49.4,55.11,102760,1.21
+29-1127,"Speech-Language Pathologist (SLP)",FL,10080,39.96,48.07,50.7,99990,0.86
+29-1127,"Speech-Language Pathologist (SLP)",GA,4030,35.57,46.52,51.94,96760,0.7
+29-1127,"Speech-Language Pathologist (SLP)",HI,270,36.07,46.9,51.9,97560,0.37
+29-1127,"Speech-Language Pathologist (SLP)",IA,1540,33.88,38.97,46.14,81050,0.84
+29-1127,"Speech-Language Pathologist (SLP)",ID,1210,36.69,40.57,47.77,84380,1.2
+29-1127,"Speech-Language Pathologist (SLP)",IL,9040,36.82,45.71,52.08,95080,1.26
+29-1127,"Speech-Language Pathologist (SLP)",IN,3310,36.24,42,51,87360,0.88
+29-1127,"Speech-Language Pathologist (SLP)",KS,1690,31.26,38.52,47.91,80120,1
+29-1127,"Speech-Language Pathologist (SLP)",KY,2610,33.78,40.17,50.06,83550,1.11
+29-1127,"Speech-Language Pathologist (SLP)",LA,3000,29.23,33.46,43.59,69610,1.31
+29-1127,"Speech-Language Pathologist (SLP)",MA,5290,39.95,48.71,57.26,101310,1.23
+29-1127,"Speech-Language Pathologist (SLP)",MD,3510,38.16,47.69,54.93,99190,1.08
+29-1127,"Speech-Language Pathologist (SLP)",ME,640,35.55,39.74,47.63,82660,0.85
+29-1127,"Speech-Language Pathologist (SLP)",MI,4730,36.57,42.84,48.75,89120,0.91
+29-1127,"Speech-Language Pathologist (SLP)",MN,3890,37.65,42.97,48.39,89380,1.12
+29-1127,"Speech-Language Pathologist (SLP)",MO,3230,34.39,42.92,49.63,89280,0.93
+29-1127,"Speech-Language Pathologist (SLP)",MS,1790,29.85,37.56,47.05,78130,1.31
+29-1127,"Speech-Language Pathologist (SLP)",MT,490,31.25,37.86,44.95,78740,0.81
+29-1127,"Speech-Language Pathologist (SLP)",NC,5600,34.21,41.57,49.53,86460,0.96
+29-1127,"Speech-Language Pathologist (SLP)",ND,630,29.58,36.17,41.31,75240,1.24
+29-1127,"Speech-Language Pathologist (SLP)",NE,1310,35.84,40.55,47.77,84350,1.08
+29-1127,"Speech-Language Pathologist (SLP)",NH,720,36.15,39.92,48.47,83040,0.89
+29-1127,"Speech-Language Pathologist (SLP)",NJ,6840,39.75,48.83,61.98,101560,1.35
+29-1127,"Speech-Language Pathologist (SLP)",NM,1250,37.95,47.45,59.58,98690,1.22
+29-1127,"Speech-Language Pathologist (SLP)",NV,1270,40,50.25,57.52,104510,0.69
+29-1127,"Speech-Language Pathologist (SLP)",NY,15310,37.77,48.37,63.07,100610,1.34
+29-1127,"Speech-Language Pathologist (SLP)",OH,7270,37.14,44.86,50.72,93300,1.11
+29-1127,"Speech-Language Pathologist (SLP)",OK,1870,29.13,40.61,50.82,84470,0.93
+29-1127,"Speech-Language Pathologist (SLP)",OR,1600,41.26,49.35,61.4,102660,0.69
+29-1127,"Speech-Language Pathologist (SLP)",PA,6570,34.83,44.69,51.92,92960,0.92
+29-1127,"Speech-Language Pathologist (SLP)",PR,150,23,23.94,28.47,49800,0.13
+29-1127,"Speech-Language Pathologist (SLP)",RI,720,44.36,50,53.66,104000,1.22
+29-1127,"Speech-Language Pathologist (SLP)",SC,2190,33.05,43.52,51.41,90530,0.81
+29-1127,"Speech-Language Pathologist (SLP)",SD,410,30,31.58,39.69,65680,0.77
+29-1127,"Speech-Language Pathologist (SLP)",TN,3320,31.12,40.69,48.92,84630,0.86
+29-1127,"Speech-Language Pathologist (SLP)",TX,19120,38.09,48.03,56.96,99910,1.15
+29-1127,"Speech-Language Pathologist (SLP)",UT,1460,31.97,44.02,51.37,91560,0.71
+29-1127,"Speech-Language Pathologist (SLP)",VA,4460,37.42,46.27,56.15,96250,0.92
+29-1127,"Speech-Language Pathologist (SLP)",VT,430,37.63,39.47,47.48,82090,1.2
+29-1127,"Speech-Language Pathologist (SLP)",WA,3570,46.2,50.74,59.62,105550,0.85
+29-1127,"Speech-Language Pathologist (SLP)",WI,2940,34.79,39.9,47.85,83000,0.85
+29-1127,"Speech-Language Pathologist (SLP)",WV,880,32.52,38.93,52.06,80970,1.07
+29-1127,"Speech-Language Pathologist (SLP)",WY,240,33.03,39.44,52.66,82040,0.72
+29-2034,"Radiologic Technologist (RT/CT)",AK,370,39.26,47.56,51.04,98920,0.77
+29-2034,"Radiologic Technologist (RT/CT)",AL,3500,23.85,29.18,34.43,60700,1.12
+29-2034,"Radiologic Technologist (RT/CT)",AR,2210,27.5,30.6,37.73,63640,1.14
+29-2034,"Radiologic Technologist (RT/CT)",AZ,4670,36.04,42.89,51.41,89200,0.97
+29-2034,"Radiologic Technologist (RT/CT)",CA,20900,46.03,58.3,66.24,121260,0.77
+29-2034,"Radiologic Technologist (RT/CT)",CO,3960,36.57,42.19,49.89,87760,0.93
+29-2034,"Radiologic Technologist (RT/CT)",CT,3230,38.39,44.22,49.87,91970,1.29
+29-2034,"Radiologic Technologist (RT/CT)",DC,660,39.5,49.41,53.55,102770,0.63
+29-2034,"Radiologic Technologist (RT/CT)",DE,650,32.87,40.49,46.24,84210,0.91
+29-2034,"Radiologic Technologist (RT/CT)",FL,16470,29.85,36.9,39.74,76750,1.12
+29-2034,"Radiologic Technologist (RT/CT)",GA,7540,29.23,35.84,41.01,74550,1.04
+29-2034,"Radiologic Technologist (RT/CT)",HI,690,41.09,48.89,51.48,101700,0.74
+29-2034,"Radiologic Technologist (RT/CT)",IA,2550,29.68,31.7,38.17,65930,1.11
+29-2034,"Radiologic Technologist (RT/CT)",ID,1490,30.99,38.5,46.93,80080,1.17
+29-2034,"Radiologic Technologist (RT/CT)",IL,7650,31.73,38.43,47.09,79930,0.85
+29-2034,"Radiologic Technologist (RT/CT)",IN,5470,30.21,37.33,40.41,77640,1.15
+29-2034,"Radiologic Technologist (RT/CT)",KS,2270,29.89,36.57,39.7,76070,1.06
+29-2034,"Radiologic Technologist (RT/CT)",KY,3630,29.72,33.5,39.12,69670,1.22
+29-2034,"Radiologic Technologist (RT/CT)",LA,3370,28.08,30.61,36.66,63680,1.18
+29-2034,"Radiologic Technologist (RT/CT)",MA,5500,40,49.82,59.09,103620,1.02
+29-2034,"Radiologic Technologist (RT/CT)",MD,3370,38.01,41.29,48.02,85890,0.82
+29-2034,"Radiologic Technologist (RT/CT)",ME,1050,32.75,38.5,44.43,80080,1.1
+29-2034,"Radiologic Technologist (RT/CT)",MI,7220,30.42,36.74,39.28,76420,1.11
+29-2034,"Radiologic Technologist (RT/CT)",MN,4910,37.78,40.1,47.55,83400,1.12
+29-2034,"Radiologic Technologist (RT/CT)",MO,5170,30.33,35.14,38.83,73080,1.19
+29-2034,"Radiologic Technologist (RT/CT)",MS,2510,23.72,28.51,31.81,59300,1.45
+29-2034,"Radiologic Technologist (RT/CT)",MT,850,31.66,37.05,39.49,77070,1.12
+29-2034,"Radiologic Technologist (RT/CT)",NC,9250,30.23,35.79,40.07,74450,1.26
+29-2034,"Radiologic Technologist (RT/CT)",ND,740,30.03,32.59,38.93,67790,1.17
+29-2034,"Radiologic Technologist (RT/CT)",NE,1670,30.52,35.03,39.74,72860,1.1
+29-2034,"Radiologic Technologist (RT/CT)",NH,1240,36.26,40.82,48.42,84910,1.23
+29-2034,"Radiologic Technologist (RT/CT)",NJ,6320,38.75,45.67,49.76,95000,0.99
+29-2034,"Radiologic Technologist (RT/CT)",NM,1150,31.57,38.44,44.83,79940,0.89
+29-2034,"Radiologic Technologist (RT/CT)",NV,1840,36.59,39.86,49.92,82910,0.8
+29-2034,"Radiologic Technologist (RT/CT)",NY,13450,39.75,47.34,53.34,98470,0.94
+29-2034,"Radiologic Technologist (RT/CT)",OH,9570,31.22,37.65,39.63,78320,1.16
+29-2034,"Radiologic Technologist (RT/CT)",OK,3640,29.73,35.65,39.94,74160,1.44
+29-2034,"Radiologic Technologist (RT/CT)",OR,2700,41,49.18,53.75,102290,0.93
+29-2034,"Radiologic Technologist (RT/CT)",PA,8090,30.53,36.56,39.46,76050,0.9
+29-2034,"Radiologic Technologist (RT/CT)",PR,1300,14.41,16.96,22.95,35280,0.93
+29-2034,"Radiologic Technologist (RT/CT)",RI,660,37.96,41.02,49.7,85330,0.88
+29-2034,"Radiologic Technologist (RT/CT)",SC,3630,29.76,33.46,39.69,69600,1.06
+29-2034,"Radiologic Technologist (RT/CT)",SD,980,29.56,31.36,38.35,65240,1.45
+29-2034,"Radiologic Technologist (RT/CT)",TN,4660,28.66,31.07,37.84,64630,0.96
+29-2034,"Radiologic Technologist (RT/CT)",TX,20250,30.39,37.8,45.11,78630,0.97
+29-2034,"Radiologic Technologist (RT/CT)",UT,1780,31.57,38.94,47.48,81000,0.69
+29-2034,"Radiologic Technologist (RT/CT)",VA,5140,34.34,38.78,46.09,80670,0.84
+29-2034,"Radiologic Technologist (RT/CT)",VT,470,37.51,45.45,49.08,94540,1.04
+29-2034,"Radiologic Technologist (RT/CT)",WA,4130,39.36,49.08,58.44,102090,0.79
+29-2034,"Radiologic Technologist (RT/CT)",WI,5010,32.45,38.05,42.41,79140,1.15
+29-2034,"Radiologic Technologist (RT/CT)",WV,1810,29.34,35.65,39.12,74150,1.74
+29-2034,"Radiologic Technologist (RT/CT)",WY,430,30.62,37.43,45.99,77860,1.03
+29-2035,"MRI Technologist",AK,100,48.04,57.99,60.39,120610,1.12
+29-2035,"MRI Technologist",AL,490,32.97,37.93,41.22,78890,0.83
+29-2035,"MRI Technologist",AR,380,33.29,37.88,39.93,78780,1.04
+29-2035,"MRI Technologist",AZ,730,40.27,48.37,51.02,100600,0.81
+29-2035,"MRI Technologist",CA,3570,44.7,59.62,72.96,124000,0.7
+29-2035,"MRI Technologist",CO,670,46.12,50.66,54.51,105380,0.83
+29-2035,"MRI Technologist",CT,450,46.6,51.12,55.83,106330,0.96
+29-2035,"MRI Technologist",DC,150,48.57,61.88,62.77,128710,0.75
+29-2035,"MRI Technologist",DE,170,41.41,49.77,53.56,103510,1.25
+29-2035,"MRI Technologist",FL,2860,37.62,40.55,47.38,84330,1.03
+29-2035,"MRI Technologist",GA,1800,38.27,44.26,49.33,92060,1.32
+29-2035,"MRI Technologist",HI,140,51.81,57.39,61.94,119370,0.82
+29-2035,"MRI Technologist",IA,220,36.26,39.14,44.06,81420,0.52
+29-2035,"MRI Technologist",ID,170,44.48,48.88,50.5,101680,0.71
+29-2035,"MRI Technologist",IL,2760,39.33,45.86,49.64,95380,1.62
+29-2035,"MRI Technologist",IN,1030,36.96,41.77,47.77,86880,1.15
+29-2035,"MRI Technologist",KS,330,36.21,39.75,45.78,82670,0.82
+29-2035,"MRI Technologist",KY,650,35.86,39.52,45.7,82200,1.17
+29-2035,"MRI Technologist",LA,510,31.22,37.26,41.58,77510,0.95
+29-2035,"MRI Technologist",MA,1490,47.75,53.17,63.88,110600,1.47
+29-2035,"MRI Technologist",MD,770,46.73,50.59,55.37,105230,1
+29-2035,"MRI Technologist",ME,210,40.41,45.26,47.29,94140,1.16
+29-2035,"MRI Technologist",MI,1270,38.55,40.68,43.92,84620,1.04
+29-2035,"MRI Technologist",MN,710,41.77,48.51,51.26,100900,0.87
+29-2035,"MRI Technologist",MO,1040,36.31,39.96,44.84,83110,1.27
+29-2035,"MRI Technologist",MS,250,30.16,34.48,38.32,71710,0.78
+29-2035,"MRI Technologist",MT,150,38.32,41.8,47.88,86950,1.02
+29-2035,"MRI Technologist",NC,1180,38.2,40.93,46.12,85120,0.86
+29-2035,"MRI Technologist",ND,70,36.31,38.76,43.09,80610,0.61
+29-2035,"MRI Technologist",NE,290,37.34,39.77,44.29,82710,1.03
+29-2035,"MRI Technologist",NH,270,41.96,50.68,51.01,105420,1.4
+29-2035,"MRI Technologist",NJ,1250,45.73,49.96,55.65,103930,1.04
+29-2035,"MRI Technologist",NM,140,37.93,42.24,45.91,87850,0.58
+29-2035,"MRI Technologist",NV,340,44.16,47.24,54.28,98260,0.79
+29-2035,"MRI Technologist",NY,3240,47.16,54.46,60.45,113270,1.2
+29-2035,"MRI Technologist",OH,1840,38.76,42.15,46.48,87670,1.19
+29-2035,"MRI Technologist",OK,400,39,42.06,47.17,87480,0.83
+29-2035,"MRI Technologist",OR,510,51.34,58.62,62.54,121920,0.93
+29-2035,"MRI Technologist",PA,2250,37.91,43.81,48.44,91120,1.33
+29-2035,"MRI Technologist",PR,100,18.77,21.54,24.99,44810,0.39
+29-2035,"MRI Technologist",RI,140,42.52,50.51,55.59,105060,0.99
+29-2035,"MRI Technologist",SC,730,36.9,40.17,44.93,83550,1.14
+29-2035,"MRI Technologist",SD,210,32.51,37.03,39.97,77010,1.66
+29-2035,"MRI Technologist",TN,1350,32.52,37.79,39.79,78610,1.47
+29-2035,"MRI Technologist",TX,2930,40.32,46.53,50.95,96780,0.75
+29-2035,"MRI Technologist",UT,300,41.03,43.82,50.96,91150,0.61
+29-2035,"MRI Technologist",VA,1070,41.24,47.42,52.09,98640,0.93
+29-2035,"MRI Technologist",VT,60,41.39,49.55,63.59,103070,0.66
+29-2035,"MRI Technologist",WA,960,50.19,59.01,64.16,122750,0.97
+29-2035,"MRI Technologist",WI,530,39.64,45.54,48.44,94720,0.64
+29-2035,"MRI Technologist",WV,190,36.87,38.7,45.63,80490,0.97
+29-2035,"MRI Technologist",WY,70,36.38,44.24,49.76,92010,0.94
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",AK,140,46.92,50.81,59.88,105670,0.77
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",AL,1510,29.69,32.78,37.65,68180,1.23
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",AR,640,35.34,39.18,46.62,81500,0.85
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",AZ,2070,40.24,48.1,52.22,100040,1.1
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",CA,10110,47.84,61.79,77.2,128530,0.96
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",CO,1430,47.81,52.12,59.12,108410,0.86
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",CT,990,46.11,49.63,59.67,103230,1.01
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",DC,160,50.25,53.86,60.89,112020,0.4
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",DE,220,41.53,47.37,53.16,98530,0.78
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",FL,6670,37.59,39.88,46.91,82940,1.16
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",GA,2700,36.44,40.02,47.18,83250,0.95
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",HI,210,53.98,59.82,62.33,124430,0.57
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",IA,740,38.7,41.58,46.91,86480,0.81
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",ID,510,39.88,48.04,49.87,99920,1.02
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",IL,3270,40.97,48.4,51.6,100660,0.93
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",IN,1380,37.05,40.89,47.88,85040,0.74
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",KS,670,38.81,46.3,50.14,96310,0.8
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",KY,940,38.13,43.86,48.73,91230,0.81
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",LA,1150,34.59,38.8,44.3,80710,1.03
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",MA,2190,49.12,51.67,61.37,107480,1.04
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",MD,1760,40.71,47.7,50.62,99210,1.1
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",ME,380,39.57,45.78,49.52,95230,1.03
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",MI,3100,36.85,39.66,44,82490,1.21
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",MN,1710,45.45,49.45,52.38,102850,1
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",MO,1930,39.41,48.14,49.23,100130,1.13
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",MS,700,31.26,36.79,39.09,76520,1.04
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",MT,230,40.77,48.56,53.22,101000,0.79
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",NC,2970,37.32,41.35,48.14,86010,1.04
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",ND,240,38.61,40.55,45.27,84340,0.98
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",NE,780,37.76,39.74,47.78,82670,1.32
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",NH,400,46.94,49.89,56.48,103760,1.01
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",NJ,3370,44.55,49.59,56.17,103150,1.35
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",NM,410,37.56,41.93,50.02,87210,0.8
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",NV,640,37.7,46.15,55.71,95980,0.71
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",NY,6880,44.78,49.96,57.62,103920,1.22
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",OH,3160,38.04,39.84,46.71,82870,0.98
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",OK,1060,36.44,40.23,47.35,83670,1.07
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",OR,1210,49.47,57.8,62.91,120220,1.06
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",PA,2980,37.58,39.77,46.31,82710,0.85
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",PR,330,15.81,18.31,36.48,38090,0.6
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",RI,380,41.17,44.63,50.3,92820,1.31
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",SC,1340,37.2,40.04,46.31,83290,1
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",SD,370,31.76,38.85,42.86,80820,1.39
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",TN,1880,34.77,38.77,45.38,80640,0.99
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",TX,6960,37.79,44.51,48.41,92580,0.85
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",UT,740,40.25,48.13,51.55,100100,0.73
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",VA,2160,39.67,45.99,49.53,95660,0.91
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",VT,140,46.8,50.05,61.49,104100,0.81
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",WA,2190,48.29,58.34,64.81,121340,1.06
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",WI,1530,46.38,49.08,55.6,102090,0.9
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",WV,780,32.45,36.93,40.43,76820,1.92
+29-2032,"Diagnostic Medical Sonographer (Ultrasound)",WY,90,43.75,48.39,51.83,100650,0.53
+29-2055,"Surgical Technologist",AK,310,30.52,38.65,44.94,80380,1.28
+29-2055,"Surgical Technologist",AL,2480,18.88,23.76,28.84,49420,1.56
+29-2055,"Surgical Technologist",AR,1640,22.84,27.6,30.48,57400,1.66
+29-2055,"Surgical Technologist",AZ,2410,30.1,34.74,40.17,72260,0.98
+29-2055,"Surgical Technologist",CA,11920,30.95,39.09,47.72,81310,0.87
+29-2055,"Surgical Technologist",CO,2100,30.25,36.41,39.91,75740,0.97
+29-2055,"Surgical Technologist",CT,1220,28.43,38.41,45.7,79890,0.95
+29-2055,"Surgical Technologist",DC,340,23.68,37.27,40.28,77520,0.63
+29-2055,"Surgical Technologist",DE,340,26.22,29.93,35.59,62250,0.93
+29-2055,"Surgical Technologist",FL,9120,25.2,30.02,36.14,62440,1.22
+29-2055,"Surgical Technologist",GA,4380,24.27,30.77,37.7,64010,1.19
+29-2055,"Surgical Technologist",HI,290,28.76,39.73,42.39,82640,0.6
+29-2055,"Surgical Technologist",IA,950,24.37,29.11,30.23,60540,0.81
+29-2055,"Surgical Technologist",ID,1100,29.56,34.88,37.33,72550,1.7
+29-2055,"Surgical Technologist",IL,3570,28.92,31.08,37.34,64650,0.78
+29-2055,"Surgical Technologist",IN,2680,28.96,30.89,37.12,64240,1.11
+29-2055,"Surgical Technologist",KS,1200,23.56,29.13,32.49,60600,1.1
+29-2055,"Surgical Technologist",KY,1440,24.18,29.08,32.04,60490,0.96
+29-2055,"Surgical Technologist",LA,2230,22.79,27.58,30.19,57370,1.53
+29-2055,"Surgical Technologist",MA,2220,33.09,38.88,47.26,80870,0.81
+29-2055,"Surgical Technologist",MD,1880,28.99,33.16,39.13,68970,0.9
+29-2055,"Surgical Technologist",ME,470,27.04,30.22,36.19,62860,0.98
+29-2055,"Surgical Technologist",MI,3840,24.95,30.44,36.77,63320,1.15
+29-2055,"Surgical Technologist",MN,1770,34.97,38.56,41.55,80210,0.8
+29-2055,"Surgical Technologist",MO,2100,24.37,29.39,32.89,61120,0.95
+29-2055,"Surgical Technologist",MS,1110,22.65,23.95,28.65,49810,1.26
+29-2055,"Surgical Technologist",MT,490,23.64,29.31,33.93,60970,1.26
+29-2055,"Surgical Technologist",NC,4400,24.78,29.29,32.94,60920,1.18
+29-2055,"Surgical Technologist",ND,370,25.46,29.63,30.16,61640,1.14
+29-2055,"Surgical Technologist",NE,770,27.74,30.71,33.1,63880,0.99
+29-2055,"Surgical Technologist",NH,370,31.39,36.08,39.22,75040,0.71
+29-2055,"Surgical Technologist",NJ,2780,30.98,37.12,41.2,77200,0.86
+29-2055,"Surgical Technologist",NM,540,22.84,24.9,31.16,51780,0.83
+29-2055,"Surgical Technologist",NV,1110,28.72,36.29,40.83,75480,0.94
+29-2055,"Surgical Technologist",NY,6540,30.96,38.25,47.18,79550,0.89
+29-2055,"Surgical Technologist",OH,3730,26.63,30.01,35.48,62420,0.89
+29-2055,"Surgical Technologist",OK,1940,25.35,29.42,31.31,61190,1.51
+29-2055,"Surgical Technologist",OR,1090,35.19,39.13,45.5,81390,0.74
+29-2055,"Surgical Technologist",PA,4490,25.03,30.14,34.63,62680,0.98
+29-2055,"Surgical Technologist",PR,1080,12.93,14.71,16.44,30600,1.52
+29-2055,"Surgical Technologist",RI,240,30.68,35.64,39.19,74130,0.63
+29-2055,"Surgical Technologist",SC,2680,25.07,29.89,32.25,62160,1.54
+29-2055,"Surgical Technologist",SD,600,24.87,28.79,30.72,59870,1.73
+29-2055,"Surgical Technologist",TN,3310,24.67,29.1,30.98,60530,1.34
+29-2055,"Surgical Technologist",TX,10160,24.09,31.35,38.84,65220,0.96
+29-2055,"Surgical Technologist",UT,1170,23.65,30.15,37,62720,0.89
+29-2055,"Surgical Technologist",VA,1910,28.42,32.49,40.44,67580,0.62
+29-2055,"Surgical Technologist",VT,140,24.54,29.17,34.75,60660,0.6
+29-2055,"Surgical Technologist",WA,2510,29.97,37.15,43.57,77270,0.94
+29-2055,"Surgical Technologist",WI,2180,30.3,35.64,37.99,74120,0.98
+29-2055,"Surgical Technologist",WV,580,19,23.61,29.62,49110,1.1
+29-2055,"Surgical Technologist",WY,210,24.18,28.29,31.24,58850,1
+29-1126,"Respiratory Therapist (RRT)",AK,180,40.66,47.09,48.69,97950,0.62
+29-1126,"Respiratory Therapist (RRT)",AL,2350,27.64,31.81,36.98,66150,1.24
+29-1126,"Respiratory Therapist (RRT)",AR,1400,30.34,35.51,37.75,73870,1.19
+29-1126,"Respiratory Therapist (RRT)",AZ,3500,33.98,38.36,41.38,79780,1.2
+29-1126,"Respiratory Therapist (RRT)",CA,18650,42.19,50.4,62.03,104820,1.14
+29-1126,"Respiratory Therapist (RRT)",CO,2110,37.97,41.45,48.14,86220,0.82
+29-1126,"Respiratory Therapist (RRT)",CT,1370,38.74,40.98,47.12,85230,0.9
+29-1126,"Respiratory Therapist (RRT)",DC,430,47.55,53.82,61.25,111950,0.69
+29-1126,"Respiratory Therapist (RRT)",DE,500,39.85,43.79,46.64,91080,1.15
+29-1126,"Respiratory Therapist (RRT)",FL,8820,36.16,39.02,42.3,81160,0.99
+29-1126,"Respiratory Therapist (RRT)",GA,5150,35.77,40.24,48.89,83700,1.17
+29-1126,"Respiratory Therapist (RRT)",HI,510,41.42,45.3,49.12,94210,0.91
+29-1126,"Respiratory Therapist (RRT)",IA,910,31.09,35.94,38.81,74760,0.65
+29-1126,"Respiratory Therapist (RRT)",ID,820,34.92,37.72,38.48,78460,1.06
+29-1126,"Respiratory Therapist (RRT)",IL,4880,37.23,40.43,46.28,84090,0.89
+29-1126,"Respiratory Therapist (RRT)",IN,3170,32.58,38.33,40.85,79730,1.1
+29-1126,"Respiratory Therapist (RRT)",KS,1450,31.1,37.01,39.06,76970,1.13
+29-1126,"Respiratory Therapist (RRT)",KY,2530,30.34,34.98,38.33,72750,1.41
+29-1126,"Respiratory Therapist (RRT)",LA,2520,30.98,36.17,38.53,75240,1.45
+29-1126,"Respiratory Therapist (RRT)",MA,2220,41.4,49.12,51.89,102170,0.68
+29-1126,"Respiratory Therapist (RRT)",MD,1800,39.86,42.77,48.72,88960,0.72
+29-1126,"Respiratory Therapist (RRT)",ME,520,34.88,39.65,41.6,82470,0.9
+29-1126,"Respiratory Therapist (RRT)",MI,4520,34.49,38.39,39.91,79850,1.14
+29-1126,"Respiratory Therapist (RRT)",MN,1250,41.56,47.46,49.53,98710,0.47
+29-1126,"Respiratory Therapist (RRT)",MO,3030,31.15,37.69,39.92,78390,1.15
+29-1126,"Respiratory Therapist (RRT)",MS,1670,27.47,30.42,36.46,63270,1.6
+29-1126,"Respiratory Therapist (RRT)",MT,390,32.39,39.03,41.02,81190,0.85
+29-1126,"Respiratory Therapist (RRT)",NC,4630,32.7,38.51,42.22,80090,1.04
+29-1126,"Respiratory Therapist (RRT)",ND,270,32.12,39.06,40.66,81230,0.71
+29-1126,"Respiratory Therapist (RRT)",NE,840,35.38,39.22,41.41,81590,0.91
+29-1126,"Respiratory Therapist (RRT)",NH,360,40.53,46.13,48.64,95940,0.59
+29-1126,"Respiratory Therapist (RRT)",NJ,3350,42.09,48.47,51.12,100810,0.87
+29-1126,"Respiratory Therapist (RRT)",NM,840,30.3,33.11,37.41,68870,1.08
+29-1126,"Respiratory Therapist (RRT)",NV,1270,36.21,41.1,51.36,85480,0.91
+29-1126,"Respiratory Therapist (RRT)",NY,7010,46,51.83,61,107810,0.81
+29-1126,"Respiratory Therapist (RRT)",OH,6640,36.19,38.42,43.45,79920,1.33
+29-1126,"Respiratory Therapist (RRT)",OK,2000,32.27,37.88,40.2,78800,1.3
+29-1126,"Respiratory Therapist (RRT)",OR,1340,41.02,48.34,50.18,100560,0.76
+29-1126,"Respiratory Therapist (RRT)",PA,6530,32.18,37.74,42.12,78490,1.2
+29-1126,"Respiratory Therapist (RRT)",PR,800,14.52,16.83,34.14,35000,0.95
+29-1126,"Respiratory Therapist (RRT)",RI,260,39.92,41.78,49.28,86900,0.57
+29-1126,"Respiratory Therapist (RRT)",SC,1960,32.41,37.38,39.61,77740,0.94
+29-1126,"Respiratory Therapist (RRT)",SD,430,29.81,32.81,38.16,68240,1.04
+29-1126,"Respiratory Therapist (RRT)",TN,3440,30.61,34.68,37.81,72140,1.17
+29-1126,"Respiratory Therapist (RRT)",TX,12130,33.5,38.24,45.04,79540,0.96
+29-1126,"Respiratory Therapist (RRT)",UT,1170,33.76,38.77,41.24,80650,0.75
+29-1126,"Respiratory Therapist (RRT)",VA,3340,37.89,39.86,45.56,82910,0.9
+29-1126,"Respiratory Therapist (RRT)",VT,210,38.17,40.3,47.22,83820,0.79
+29-1126,"Respiratory Therapist (RRT)",WA,1860,40.81,48.62,51.04,101130,0.58
+29-1126,"Respiratory Therapist (RRT)",WI,1940,37.89,40.48,46.4,84210,0.74
+29-1126,"Respiratory Therapist (RRT)",WV,1140,30.71,33.01,37.19,68670,1.8
+29-1126,"Respiratory Therapist (RRT)",WY,160,32.78,38.14,39.54,79330,0.64
